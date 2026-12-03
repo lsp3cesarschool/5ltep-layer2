@@ -1,7 +1,7 @@
 {
- "run_id": "45637533855",
+ "run_id": "47032730320",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/45637533855",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
  "id": "act-end-before-start",
  "rule_version": "0.3.0",
  "origin": "expert",
@@ -30,16 +30,16 @@
  "status": "evaluated",
  "reason_code": null,
  "reason": null,
- "evaluated_at": "2026-11-25T14:48:58+00:00",
- "total": 713895,
+ "evaluated_at": "2026-12-03T04:08:36+00:00",
+ "total": 714139,
  "counts": {
-  "match": 87341,
+  "match": 87638,
   "mismatch": 639,
   "key_not_found": 0,
   "missing_value": 0,
   "invalid_value": 0,
   "ambiguous_key": 0,
-  "out_of_scope": 625915
+  "out_of_scope": 625862
  },
  "signals": 639,
  "signals_by_outcome": {
@@ -54,12 +54,12 @@
   "ibama_autos": {
    "resource": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração",
    "fetch_status": "ok",
-   "sha256": "844522a0002d9fd2ee3737fc4de06be157a12a9292663a74ae39884c49dd6c78",
+   "sha256": "5ac4426f693445211abdf93d6c2e7236f9af150ee20663ff4bd912092c31df48",
    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/auto_infracao/auto_infracao_csv.zip",
    "file": "auto_infracao_csv.zip",
    "files": null,
    "archive_members": "auto_infracao_*.csv",
-   "records": 713895,
+   "records": 714139,
    "members": [
     {
      "name": "auto_infracao_1977.csv",
@@ -111,7 +111,7 @@
     },
     {
      "name": "auto_infracao_1991.csv",
-     "records": 2121
+     "records": 2122
     },
     {
      "name": "auto_infracao_1992.csv",
@@ -223,7 +223,7 @@
     },
     {
      "name": "auto_infracao_2019.csv",
-     "records": 14530
+     "records": 14531
     },
     {
      "name": "auto_infracao_2020.csv",
@@ -247,11 +247,11 @@
     },
     {
      "name": "auto_infracao_2025.csv",
-     "records": 16273
+     "records": 16272
     },
     {
      "name": "auto_infracao_2026.csv",
-     "records": 14842
+     "records": 15085
     }
    ]
   }

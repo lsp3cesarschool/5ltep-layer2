@@ -1,7 +1,7 @@
 {
- "run_id": "45637533855",
+ "run_id": "47032730320",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/45637533855",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
  "id": "term-without-infraction",
  "rule_version": "0.2.0",
  "origin": "cross_reference",
@@ -47,7 +47,7 @@
   "ibama_autos": {
    "resource": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração",
    "fetch_status": "ok",
-   "sha256": "844522a0002d9fd2ee3737fc4de06be157a12a9292663a74ae39884c49dd6c78",
+   "sha256": "5ac4426f693445211abdf93d6c2e7236f9af150ee20663ff4bd912092c31df48",
    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/auto_infracao/auto_infracao_csv.zip",
    "file": "auto_infracao_csv.zip",
    "files": null,

@@ -1,7 +1,7 @@
 {
- "run_id": "45637533855",
+ "run_id": "47032730320",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/45637533855",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
  "id": "declared-areas-above-property",
  "rule_version": "0.1.0",
  "origin": "expert",
@@ -30,10 +30,10 @@
  "status": "evaluated",
  "reason_code": null,
  "reason": null,
- "evaluated_at": "2026-11-25T14:49:34+00:00",
- "total": 6206860,
+ "evaluated_at": "2026-12-03T04:09:08+00:00",
+ "total": 6206866,
  "counts": {
-  "match": 6160354,
+  "match": 6160360,
   "mismatch": 29980,
   "key_not_found": 0,
   "missing_value": 16526,
@@ -54,12 +54,12 @@
   "ibama_ada": {
    "resource": "dadosabertos.ibama.gov.br › ato-declaratorio-ambiental-ada › Ato Declaratório Ambiental (ADA)",
    "fetch_status": "ok",
-   "sha256": "75877c0e58499d41fb68003227e280185fdab47338aefd34d0c6ba51ef6dbd71",
+   "sha256": "8d15e142f3ecec5bd7de382dbdda79dde3b3b6f11fd41bc3dcd4c6b4b282cfc2",
    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/ADA/atoDeclaratorio/ADA_atoDeclaratorio_csv.zip",
    "file": "ADA_atoDeclaratorio_csv.zip",
    "files": null,
    "archive_members": "ADA_atoDeclaratorio_*.csv",
-   "records": 6206860,
+   "records": 6206866,
    "members": [
     {
      "name": "ADA_atoDeclaratorio_1997.csv",
@@ -179,7 +179,7 @@
     },
     {
      "name": "ADA_atoDeclaratorio_2026.csv",
-     "records": 103479
+     "records": 103485
     }
    ]
   }

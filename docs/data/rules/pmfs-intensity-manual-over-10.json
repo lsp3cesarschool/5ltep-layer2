@@ -1,10 +1,10 @@
 {
  "rule": "pmfs-intensity-manual-over-10",
  "rule_version": "0.1.0",
- "evaluated_at": "2026-11-25T14:48:45+00:00",
- "run_id": "45637533855",
+ "evaluated_at": "2026-12-03T04:08:23+00:00",
+ "run_id": "47032730320",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/45637533855",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
  "numbering": "registro por arquivo (o publicado, ou cada arquivo dentro do zip); 1 = primeira linha após o cabeçalho",
  "sources": {
   "ibama_pmfs": {
@@ -13,8 +13,8 @@
    "files": null,
    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SINAFLOR/pmfs/AmazoniaLegal/pmfsAmazoniaLegal.csv",
    "archive_members": null,
-   "sha256": "cf0add8cd59c4ebdf749b9e16c0d4c8021a68c2fd1d5856c1858a3a363efee05",
-   "records": 10372
+   "sha256": "3249d137698f209cd1383414e6bde0651aaadae063018df2714b5e0dd6455051",
+   "records": 10393
   }
  },
  "counts": {
@@ -24,9 +24,9 @@
   "missing_value": 0,
   "invalid_value": 0,
   "ambiguous_key": 0,
-  "out_of_scope": 10287
+  "out_of_scope": 10308
  },
- "total": 10372,
+ "total": 10393,
  "records": {
   "mismatch": {
    "pmfsAmazoniaLegal.csv": [
@@ -41,37 +41,37 @@
     996,
     1004,
     1061,
-    1941,
-    1942,
-    1943,
-    1944,
-    1945,
-    8604,
-    8606,
-    8607,
-    8608,
-    8614,
-    8615,
-    8616,
-    8617,
-    8618,
-    8655,
-    9371,
-    9471
+    1951,
+    1952,
+    1953,
+    1954,
+    1955,
+    8622,
+    8623,
+    8624,
+    8661,
+    8662,
+    8668,
+    8669,
+    8670,
+    8672,
+    8673,
+    9392,
+    9492
    ]
   }
  },
  "members": [
   {
    "name": "pmfsAmazoniaLegal.csv",
-   "records": 10372
+   "records": 10393
   }
  ],
  "by_member": {
   "pmfsAmazoniaLegal.csv": {
    "match": 57,
    "mismatch": 28,
-   "out_of_scope": 10287
+   "out_of_scope": 10308
   }
  },
  "by_period": {
@@ -125,7 +125,7 @@
   "2026": {
    "match": 1,
    "mismatch": 2,
-   "out_of_scope": 1155
+   "out_of_scope": 1176
   }
  },
  "timeline": "ibama_pmfs.DATA_DE_EMISSAO"

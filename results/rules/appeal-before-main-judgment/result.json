@@ -1,7 +1,7 @@
 {
- "run_id": "45637533855",
+ "run_id": "47032730320",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/45637533855",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
  "id": "appeal-before-main-judgment",
  "rule_version": "0.3.0",
  "origin": "expert",
@@ -35,7 +35,7 @@
   "ibama_julgamentos": {
    "resource": "dadosabertos.ibama.gov.br › julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama › Volume de Julgamento de Auto de Infração",
    "fetch_status": "ok",
-   "sha256": "b1c39232c51f64bfba7997545ffa1fb5d2c22398f2513f71c5847aa44ae57d65",
+   "sha256": "fa40b8bdc0130db70b32e009cb15b14abcd7174bf0b84e60c1f7861b113904dd",
    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/JULGAMENTOS_AUTO_INFRACAO_REALIZADO_AMBITO_IBAMA/julgamentos_auto_infracao_realizado_ambito_ibama_csv.zip",
    "file": "julgamentos_auto_infracao_realizado_ambito_ibama_csv.zip",
    "files": null,

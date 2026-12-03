@@ -1,7 +1,7 @@
 {
- "run_id": "45637533855",
+ "run_id": "47032730320",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/45637533855",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
  "id": "exploration-outside-validity",
  "rule_version": "0.2.0",
  "origin": "expert",
@@ -30,20 +30,20 @@
  "status": "evaluated",
  "reason_code": null,
  "reason": null,
- "evaluated_at": "2026-11-25T14:48:45+00:00",
- "total": 2456925,
+ "evaluated_at": "2026-12-03T04:08:23+00:00",
+ "total": 2465602,
  "counts": {
-  "match": 2385764,
-  "mismatch": 71161,
+  "match": 2393427,
+  "mismatch": 72175,
   "key_not_found": 0,
   "missing_value": 0,
   "invalid_value": 0,
   "ambiguous_key": 0,
   "out_of_scope": 0
  },
- "signals": 71161,
+ "signals": 72175,
  "signals_by_outcome": {
-  "mismatch": 71161,
+  "mismatch": 72175,
   "key_not_found": 0,
   "missing_value": 0,
   "invalid_value": 0,
@@ -54,12 +54,12 @@
   "ibama_if100": {
    "resource": "dadosabertos.ibama.gov.br › volumes-explorados-if-100 › Volumes Explorados - IF 100%",
    "fetch_status": "ok",
-   "sha256": "3f362aa19c353e274be26edb8e718760bf12f5791d99a1a6a0d9fb73ff4ba5a4",
+   "sha256": "cc75b9acdd1b4bd044b686a084dfe439d133f76f8dc05f8860b87bfd2eb4ff54",
    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SINAFLOR/VolumesExploradosIf100/volumes_explorados_if_100_csv.zip",
    "file": "volumes_explorados_if_100_csv.zip",
    "files": null,
    "archive_members": "volumes_explorados_if_100_ano_*.csv",
-   "records": 2456925,
+   "records": 2465602,
    "members": [
     {
      "name": "volumes_explorados_if_100_ano_2017.csv",
@@ -83,7 +83,7 @@
     },
     {
      "name": "volumes_explorados_if_100_ano_2022.csv",
-     "records": 368402
+     "records": 368403
     },
     {
      "name": "volumes_explorados_if_100_ano_2023.csv",
@@ -91,15 +91,15 @@
     },
     {
      "name": "volumes_explorados_if_100_ano_2024.csv",
-     "records": 408666
+     "records": 408767
     },
     {
      "name": "volumes_explorados_if_100_ano_2025.csv",
-     "records": 283982
+     "records": 285239
     },
     {
      "name": "volumes_explorados_if_100_ano_2026.csv",
-     "records": 165287
+     "records": 172605
     }
    ]
   }

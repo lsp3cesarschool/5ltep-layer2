@@ -1,10 +1,10 @@
 {
  "rule": "expiry-before-issue",
  "rule_version": "0.2.0",
- "evaluated_at": "2026-11-25T14:49:34+00:00",
- "run_id": "45637533855",
+ "evaluated_at": "2026-12-03T04:09:08+00:00",
+ "run_id": "47032730320",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/45637533855",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
  "numbering": "registro por arquivo (o publicado, ou cada arquivo dentro do zip); 1 = primeira linha após o cabeçalho",
  "sources": {
   "ibama_licencas": {
@@ -13,12 +13,12 @@
    "files": null,
    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SISLIC/sislic-licencas.csv",
    "archive_members": null,
-   "sha256": "c38f29c150b780e79df5ddb23474ca96047ae99036082518f0438da2701775be",
-   "records": 14418
+   "sha256": "df2aa28e85e5dfe6c3f2c5d968dc7d0aa2ad4439b365fce20c17aee54ff4f41b",
+   "records": 14438
   }
  },
  "counts": {
-  "match": 14356,
+  "match": 14376,
   "mismatch": 54,
   "key_not_found": 0,
   "missing_value": 8,
@@ -26,64 +26,64 @@
   "ambiguous_key": 0,
   "out_of_scope": 0
  },
- "total": 14418,
+ "total": 14438,
  "records": {
   "mismatch": {
    "sislic-licencas.csv": [
-    50,
-    107,
+    51,
+    104,
     154,
     636,
     678,
-    927,
-    944,
-    970,
-    980,
-    998,
-    1407,
-    2055,
-    2152,
-    2183,
-    2217,
-    2654,
-    3788,
-    4317,
-    5084,
-    5113,
-    5115,
-    6623,
-    6843,
-    7187,
-    8023,
-    8519,
-    8555,
-    8924,
-    9777,
-    9950,
-    11700,
-    11781,
-    11880,
-    12132,
-    12135,
-    12160,
-    12162,
-    12184,
-    12277,
-    12355,
-    12470,
-    12533,
-    12594,
-    12965,
-    13089,
-    13695,
-    13996,
+    932,
+    948,
+    974,
+    982,
+    1004,
+    1411,
+    2059,
+    2156,
+    2189,
+    2221,
+    2659,
+    3796,
+    4325,
+    5092,
+    5121,
+    5123,
+    6631,
+    6851,
+    7195,
+    8032,
+    8527,
+    8565,
+    8933,
+    9786,
+    9959,
+    11711,
+    11795,
+    11893,
+    12148,
+    12150,
+    12177,
+    12178,
+    12200,
+    12293,
+    12371,
+    12487,
+    12550,
+    12611,
+    12982,
+    13107,
+    13714,
     14015,
-    14076,
-    14090,
-    14092,
-    14114,
-    14119,
-    14120
+    14035,
+    14096,
+    14109,
+    14111,
+    14132,
+    14134,
+    14139
    ]
   },
   "missing_value": {
@@ -91,23 +91,23 @@
     702,
     705,
     707,
-    5073,
-    5074,
-    5075,
-    9761,
-    11560
+    5081,
+    5082,
+    5083,
+    9770,
+    11571
    ]
   }
  },
  "members": [
   {
    "name": "sislic-licencas.csv",
-   "records": 14418
+   "records": 14438
   }
  ],
  "by_member": {
   "sislic-licencas.csv": {
-   "match": 14356,
+   "match": 14376,
    "mismatch": 54,
    "missing_value": 8
   }
@@ -235,7 +235,7 @@
    "mismatch": 3
   },
   "2023": {
-   "match": 514,
+   "match": 516,
    "mismatch": 3
   },
   "2024": {
@@ -243,11 +243,11 @@
    "mismatch": 1
   },
   "2025": {
-   "match": 928,
+   "match": 929,
    "mismatch": 8
   },
   "2026": {
-   "match": 739,
+   "match": 756,
    "mismatch": 6
   },
   "unknown": {

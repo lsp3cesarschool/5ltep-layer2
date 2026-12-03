@@ -1,11 +1,11 @@
 {
- "run_id": "45637533855",
+ "run_id": "47032730320",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/45637533855",
- "started_at": "2026-11-25T14:45:40+00:00",
- "finished_at": "2026-11-25T14:49:36+00:00",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
+ "started_at": "2026-12-03T04:06:42+00:00",
+ "finished_at": "2026-12-03T04:09:10+00:00",
  "engine": {
-  "commit": "fb1de4df7cd7aa58150ff2f6ac4f1383abc35268",
+  "commit": "de345e6757a0450ea0d0d1d7cb46673aa57270b6",
   "uncommitted_changes": false,
   "python": "3.12.16",
   "duckdb": "2.0.1"
@@ -13,21 +13,21 @@
  "primary_portal": "https://dadosabertos.ibama.gov.br",
  "download_speed": {
   "primary": {
-   "resources": 15,
-   "bytes": 1437671954,
-   "seconds": 150.22,
-   "mb_per_s": 9.57
+   "resources": 12,
+   "bytes": 1380039086,
+   "seconds": 64.8,
+   "mb_per_s": 21.297
   },
   "secondary": {
    "resources": 4,
-   "bytes": 1086349,
-   "seconds": 2.54,
-   "mb_per_s": 0.428
+   "bytes": 1093535,
+   "seconds": 4.06,
+   "mb_per_s": 0.269
   },
   "processing": {
-   "bytes": 1438758303,
-   "seconds": 73.66,
-   "mb_per_s": 19.532
+   "bytes": 1381132621,
+   "seconds": 70.01,
+   "mb_per_s": 19.728
   }
  },
  "rules": [
@@ -248,8 +248,8 @@
    "status": "ok",
    "resource_id": "dddd819f-275a-4653-9104-772dd7519e6a",
    "metadata_modified": "2026-05-26T13:12:04.055944",
-   "bytes": 107350278,
-   "sha256": "2636a81cf426863792e8e105313b287bc0cd885706b4552efcb2727c023d1d44"
+   "bytes": 107548869,
+   "sha256": "592062eb1411797308bde6671b8989af957e885bc92281c8c4ff5bf126b904a8"
   },
   {
    "label": "dados.mma.gov.br › especies-ameacadas › FAUNA - Lista de Espécies Ameaçadas - 2021.csv",
@@ -264,8 +264,8 @@
    "status": "ok",
    "resource_id": "8f88b43e-287a-470b-a730-db440f9e37fa",
    "metadata_modified": "2026-11-25T13:45:27.721348",
-   "bytes": 215400222,
-   "sha256": "9d02ce32deb396bab674953262761fdc065e03aa1f834ac61aa9710d6ede0e5f"
+   "bytes": 215985242,
+   "sha256": "372079bc245f130f7ddd0804fa49ea3b14ea3822b347a18285f1bd88a476244e"
   },
   {
    "label": "dadosabertos.ibama.gov.br › sisfauna-plantel-exato › Sisfauna - Plantel Exato",
@@ -288,16 +288,16 @@
    "status": "ok",
    "resource_id": "ac345e77-863b-472c-a06a-4f171263bc70",
    "metadata_modified": "2026-10-08T18:25:45.623139",
-   "bytes": 52752398,
-   "sha256": "3f362aa19c353e274be26edb8e718760bf12f5791d99a1a6a0d9fb73ff4ba5a4"
+   "bytes": 52940787,
+   "sha256": "cc75b9acdd1b4bd044b686a084dfe439d133f76f8dc05f8860b87bfd2eb4ff54"
   },
   {
    "label": "dadosabertos.ibama.gov.br › sinaflor-pmfs-amazonia-legal › PMFS Amazônia Legal",
    "status": "ok",
    "resource_id": "fac201c9-8e09-49d5-9113-1608cf45b8c8",
    "metadata_modified": "2026-07-08T14:24:45.875541",
-   "bytes": 5987130,
-   "sha256": "cf0add8cd59c4ebdf749b9e16c0d4c8021a68c2fd1d5856c1858a3a363efee05"
+   "bytes": 6001229,
+   "sha256": "3249d137698f209cd1383414e6bde0651aaadae063018df2714b5e0dd6455051"
   },
   {
    "label": "dados.florestal.gov.br › especies-florestais-madeireiras-comerciais › Dados_abertos_especies_madeireiras_SNIF_fonte_LPF_SFB",
@@ -311,25 +311,25 @@
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração",
    "status": "ok",
    "resource_id": "b2aba344-95df-43c0-b2ba-f4353cfd9a00",
-   "metadata_modified": "2026-05-27T18:01:46.734752",
-   "bytes": 123857219,
-   "sha256": "844522a0002d9fd2ee3737fc4de06be157a12a9292663a74ae39884c49dd6c78"
+   "metadata_modified": "2026-11-25T17:34:16.079509",
+   "bytes": 124003292,
+   "sha256": "5ac4426f693445211abdf93d6c2e7236f9af150ee20663ff4bd912092c31df48"
   },
   {
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - biomas",
-   "status": "ok",
-   "resource_id": "afe30a48-eb96-4915-8f13-c4e838dae033",
-   "metadata_modified": "2026-05-27T18:04:02.767720",
-   "bytes": 14387543,
-   "sha256": "8361eb30c8daf8887410cd22d20f540185aa603c659b9df89c284f1310bd7a7f"
+   "status": "resource_not_found",
+   "resource_id": null,
+   "metadata_modified": null,
+   "bytes": null,
+   "sha256": null
   },
   {
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - enquadramento legal",
-   "status": "ok",
-   "resource_id": "903120d7-9a73-46d2-8e22-93576f4f855b",
-   "metadata_modified": "2026-05-27T18:02:06.168436",
-   "bytes": 8208496,
-   "sha256": "86c913c293252819796d22af7fb4f6ccf7defb03647d633c5f2c99eb6500008c"
+   "status": "resource_not_found",
+   "resource_id": null,
+   "metadata_modified": null,
+   "bytes": null,
+   "sha256": null
   },
   {
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-termo-de-apreensao › Termo de apreensão",
@@ -341,35 +341,35 @@
   },
   {
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - espécimes",
-   "status": "ok",
-   "resource_id": "160b14e2-d7d8-40aa-b06c-295575a5fb9c",
-   "metadata_modified": "2026-05-27T18:03:22.235198",
-   "bytes": 5388046,
-   "sha256": "582ea95c05063779c025bc00ddd56da5d55baad5b50b3e9af75456915bba37a2"
+   "status": "resource_not_found",
+   "resource_id": null,
+   "metadata_modified": null,
+   "bytes": null,
+   "sha256": null
   },
   {
    "label": "dadosabertos.ibama.gov.br › ato-declaratorio-ambiental-ada › Ato Declaratório Ambiental (ADA)",
    "status": "ok",
    "resource_id": "09494a73-726a-4341-92ca-b97cf35914b2",
    "metadata_modified": "2026-07-08T20:22:30.700745",
-   "bytes": 401226703,
-   "sha256": "75877c0e58499d41fb68003227e280185fdab47338aefd34d0c6ba51ef6dbd71"
+   "bytes": 370433385,
+   "sha256": "8d15e142f3ecec5bd7de382dbdda79dde3b3b6f11fd41bc3dcd4c6b4b282cfc2"
   },
   {
    "label": "dadosabertos.ibama.gov.br › licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama › Licenças ambientais de atividades e ...",
    "status": "ok",
    "resource_id": "9e4873d3-10d8-464f-a883-88be3b3abf06",
    "metadata_modified": "2026-05-29T14:52:20.514226",
-   "bytes": 3358310,
-   "sha256": "c38f29c150b780e79df5ddb23474ca96047ae99036082518f0438da2701775be"
+   "bytes": 3363513,
+   "sha256": "df2aa28e85e5dfe6c3f2c5d968dc7d0aa2ad4439b365fce20c17aee54ff4f41b"
   },
   {
    "label": "dadosabertos.ibama.gov.br › julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama › Volume de Julgamento de Auto de Infração",
    "status": "ok",
    "resource_id": "6fe07a2f-718a-4d04-a386-2a1cd3e96afb",
    "metadata_modified": "2026-11-18T14:07:29.363903",
-   "bytes": 11992967,
-   "sha256": "b1c39232c51f64bfba7997545ffa1fb5d2c22398f2513f71c5847aa44ae57d65"
+   "bytes": 12000130,
+   "sha256": "fa40b8bdc0130db70b32e009cb15b14abcd7174bf0b84e60c1f7861b113904dd"
   },
   {
    "label": "dadosabertos.ibama.gov.br › arrecadacao-de-multas-ambientais-bens-tutelados › Arrecadação de Multas por Bens Tutelados",
@@ -384,24 +384,24 @@
    "status": "ok",
    "resource_id": "5baa8719-cbc7-4a31-956c-d8d016ab5672",
    "metadata_modified": "2026-08-17T13:54:52.498258",
-   "bytes": 13576797,
-   "sha256": "12fa08c61fb8102a7c1d03729f4d90af46697cbbd937553dd95243a9010ff849"
+   "bytes": 13576794,
+   "sha256": "a36990d7f2972d1d0e1ad46f8a32879139ed0d3896166e2673de67e7c4424ed1"
   },
   {
    "label": "dados.agricultura.gov.br › sistema-de-agrotoxicos-fitossanitarios-agrofit › Produto Técnico",
    "status": "ok",
    "resource_id": "a200c70b-e025-4a9a-be1b-ec7275d7921f",
    "metadata_modified": null,
-   "bytes": 722650,
-   "sha256": "b9a1a4d392a06003cd53bdd0ede827e6e05dc98ff015de71a30168e398faf64f"
+   "bytes": 729821,
+   "sha256": "2e38c2df0ec3b41870f263ef79b14e5fa131cc956a7c2fe3dd331b8d353a3a4c"
   },
   {
    "label": "dadosabertos.tse.jus.br › codigos-oficiais-de-uf-e-municipios-segundo-o-tse-e-o-ibge › Códigos oficiais de UF e municípios segundo o TSE e o IBGE",
    "status": "ok",
    "resource_id": "c6c767d7-f341-4256-8dff-010683a9c796",
    "metadata_modified": "2025-06-24T18:07:38.590296",
-   "bytes": 139057,
-   "sha256": "a0a9551c2e9acc83c98f2b9bc3c167d4cbbf0490708b5425365b7da063e89db7"
+   "bytes": 139072,
+   "sha256": "1b9fff91d9545c573c779d4f45826b3c97514be8b1196333185c1bf7813bc306"
   }
  ]
 }

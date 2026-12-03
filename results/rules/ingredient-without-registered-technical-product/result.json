@@ -1,7 +1,7 @@
 {
- "run_id": "45637533855",
+ "run_id": "47032730320",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/45637533855",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
  "id": "ingredient-without-registered-technical-product",
  "rule_version": "0.1.0",
  "origin": "cross_reference",
@@ -35,7 +35,7 @@
  "status": "evaluated",
  "reason_code": null,
  "reason": null,
- "evaluated_at": "2026-11-25T14:49:35+00:00",
+ "evaluated_at": "2026-12-03T04:09:09+00:00",
  "total": 124311,
  "counts": {
   "match": 13227,
@@ -59,7 +59,7 @@
   "ibama_comercializacao": {
    "resource": "dadosabertos.ibama.gov.br › relatorios-de-comercializacao-de-agrotoxicos › Dados - CSV",
    "fetch_status": "ok",
-   "sha256": "12fa08c61fb8102a7c1d03729f4d90af46697cbbd937553dd95243a9010ff849",
+   "sha256": "a36990d7f2972d1d0e1ad46f8a32879139ed0d3896166e2673de67e7c4424ed1",
    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/AGROTOXICOS/RelatoriosdeComercializacaodeAgrotoxicos/relatorios_comercializacao_agrotoxicos.csv",
    "file": "relatorios_comercializacao_agrotoxicos.csv",
    "files": null,
@@ -75,16 +75,16 @@
   "mapa_agrofit": {
    "resource": "dados.agricultura.gov.br › sistema-de-agrotoxicos-fitossanitarios-agrofit › Produto Técnico",
    "fetch_status": "ok",
-   "sha256": "b9a1a4d392a06003cd53bdd0ede827e6e05dc98ff015de71a30168e398faf64f",
+   "sha256": "2e38c2df0ec3b41870f263ef79b14e5fa131cc956a7c2fe3dd331b8d353a3a4c",
    "url": "https://dados.agricultura.gov.br/dataset/6c913699-e82e-4da3-a0a1-fb6c431e367f/resource/a200c70b-e025-4a9a-be1b-ec7275d7921f/download/agrofitprodutostecnicos.csv",
    "file": "agrofitprodutostecnicos.csv",
    "files": null,
    "archive_members": null,
-   "records": 3051,
+   "records": 3085,
    "members": [
     {
      "name": "agrofitprodutostecnicos.csv",
-     "records": 3051
+     "records": 3085
     }
    ]
   }

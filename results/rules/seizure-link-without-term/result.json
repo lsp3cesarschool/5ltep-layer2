@@ -1,7 +1,7 @@
 {
- "run_id": "45637533855",
+ "run_id": "47032730320",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/45637533855",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
  "id": "seizure-link-without-term",
  "rule_version": "0.1.0",
  "origin": "cross_reference",
@@ -39,12 +39,12 @@
   "ibama_autos": {
    "resource": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração",
    "fetch_status": "ok",
-   "sha256": "844522a0002d9fd2ee3737fc4de06be157a12a9292663a74ae39884c49dd6c78",
+   "sha256": "5ac4426f693445211abdf93d6c2e7236f9af150ee20663ff4bd912092c31df48",
    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/auto_infracao/auto_infracao_csv.zip",
    "file": "auto_infracao_csv.zip",
    "files": null,
    "archive_members": "auto_infracao_*.csv",
-   "records": 713895,
+   "records": 714139,
    "members": [
     {
      "name": "auto_infracao_1977.csv",
@@ -96,7 +96,7 @@
     },
     {
      "name": "auto_infracao_1991.csv",
-     "records": 2121
+     "records": 2122
     },
     {
      "name": "auto_infracao_1992.csv",
@@ -208,7 +208,7 @@
     },
     {
      "name": "auto_infracao_2019.csv",
-     "records": 14530
+     "records": 14531
     },
     {
      "name": "auto_infracao_2020.csv",
@@ -232,11 +232,11 @@
     },
     {
      "name": "auto_infracao_2025.csv",
-     "records": 16273
+     "records": 16272
     },
     {
      "name": "auto_infracao_2026.csv",
-     "records": 14842
+     "records": 15085
     }
    ]
   },

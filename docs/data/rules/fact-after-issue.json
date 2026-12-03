@@ -1,10 +1,10 @@
 {
  "rule": "fact-after-issue",
  "rule_version": "0.3.0",
- "evaluated_at": "2026-11-25T14:49:00+00:00",
- "run_id": "45637533855",
+ "evaluated_at": "2026-12-03T04:08:36+00:00",
+ "run_id": "47032730320",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/45637533855",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
  "numbering": "registro por arquivo (o publicado, ou cada arquivo dentro do zip); 1 = primeira linha após o cabeçalho",
  "sources": {
   "ibama_autos": {
@@ -13,20 +13,20 @@
    "files": null,
    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/auto_infracao/auto_infracao_csv.zip",
    "archive_members": "auto_infracao_*.csv",
-   "sha256": "844522a0002d9fd2ee3737fc4de06be157a12a9292663a74ae39884c49dd6c78",
-   "records": 713895
+   "sha256": "5ac4426f693445211abdf93d6c2e7236f9af150ee20663ff4bd912092c31df48",
+   "records": 714139
   }
  },
  "counts": {
-  "match": 85839,
-  "mismatch": 2144,
+  "match": 86130,
+  "mismatch": 2150,
   "key_not_found": 0,
   "missing_value": 0,
   "invalid_value": 0,
   "ambiguous_key": 0,
-  "out_of_scope": 625912
+  "out_of_scope": 625859
  },
- "total": 713895,
+ "total": 714139,
  "records": {
   "mismatch": {
    "auto_infracao_2019.csv": [
@@ -106,7 +106,7 @@
     14334,
     14365,
     14431,
-    14514
+    14515
    ],
    "auto_infracao_2020.csv": [
     44,
@@ -410,16 +410,16 @@
     9146,
     9184,
     9185,
-    9200,
+    9201,
     9236,
     9237,
-    9315,
-    9349,
-    9400,
-    9461,
-    9489,
-    9525,
-    9528
+    9314,
+    9348,
+    9401,
+    9462,
+    9490,
+    9526,
+    9532
    ],
    "auto_infracao_2021.csv": [
     10,
@@ -1295,7 +1295,7 @@
     16368,
     16380,
     16381,
-    16450,
+    16451,
     16648,
     16661,
     16789,
@@ -1837,14 +1837,14 @@
     14912,
     14944,
     14974,
-    15296,
-    15349,
-    15496,
-    15621,
-    15748,
-    15875,
-    15958,
-    16104
+    15297,
+    15350,
+    15485,
+    15610,
+    15749,
+    15876,
+    15959,
+    16116
    ],
    "auto_infracao_2026.csv": [
     28,
@@ -2163,31 +2163,37 @@
     11377,
     11378,
     11379,
-    11515,
-    11609,
-    11699,
-    12037,
-    12154,
-    12342,
-    12643,
-    12857,
-    12992,
-    13145,
-    13199,
-    13268,
-    13350,
-    13354,
-    13415,
-    13432,
-    13473,
-    13474,
-    13520,
-    13534,
-    13839,
-    14171,
-    14193,
-    14328,
-    14785
+    11461,
+    11750,
+    11849,
+    11935,
+    11969,
+    12017,
+    12340,
+    12453,
+    12630,
+    12933,
+    13149,
+    13280,
+    13440,
+    13475,
+    13493,
+    13571,
+    13610,
+    13661,
+    13665,
+    13725,
+    13742,
+    13785,
+    13786,
+    13836,
+    13849,
+    13943,
+    14416,
+    14507,
+    14534,
+    14571,
+    15031
    ]
   }
  },
@@ -2242,7 +2248,7 @@
   },
   {
    "name": "auto_infracao_1991.csv",
-   "records": 2121
+   "records": 2122
   },
   {
    "name": "auto_infracao_1992.csv",
@@ -2354,7 +2360,7 @@
   },
   {
    "name": "auto_infracao_2019.csv",
-   "records": 14530
+   "records": 14531
   },
   {
    "name": "auto_infracao_2020.csv",
@@ -2378,11 +2384,11 @@
   },
   {
    "name": "auto_infracao_2025.csv",
-   "records": 16273
+   "records": 16272
   },
   {
    "name": "auto_infracao_2026.csv",
-   "records": 14842
+   "records": 15085
   }
  ],
  "by_member": {
@@ -2423,7 +2429,7 @@
    "out_of_scope": 3387
   },
   "auto_infracao_1991.csv": {
-   "out_of_scope": 2121
+   "out_of_scope": 2122
   },
   "auto_infracao_1992.csv": {
    "out_of_scope": 1063
@@ -2512,12 +2518,12 @@
   "auto_infracao_2019.csv": {
    "match": 1837,
    "mismatch": 77,
-   "out_of_scope": 12616
+   "out_of_scope": 12617
   },
   "auto_infracao_2020.csv": {
-   "match": 8105,
+   "match": 8106,
    "mismatch": 311,
-   "out_of_scope": 1118
+   "out_of_scope": 1117
   },
   "auto_infracao_2021.csv": {
    "match": 8519,
@@ -2542,12 +2548,12 @@
   "auto_infracao_2025.csv": {
    "match": 14944,
    "mismatch": 357,
-   "out_of_scope": 972
+   "out_of_scope": 971
   },
   "auto_infracao_2026.csv": {
-   "match": 13028,
-   "mismatch": 341,
-   "out_of_scope": 1473
+   "match": 13318,
+   "mismatch": 347,
+   "out_of_scope": 1420
   }
  },
  "by_period": {
@@ -2588,7 +2594,7 @@
    "out_of_scope": 3387
   },
   "1991": {
-   "out_of_scope": 2121
+   "out_of_scope": 2122
   },
   "1992": {
    "out_of_scope": 1063
@@ -2677,12 +2683,12 @@
   "2019": {
    "match": 1837,
    "mismatch": 77,
-   "out_of_scope": 12616
+   "out_of_scope": 12617
   },
   "2020": {
-   "match": 8105,
+   "match": 8106,
    "mismatch": 311,
-   "out_of_scope": 1118
+   "out_of_scope": 1117
   },
   "2021": {
    "match": 8519,
@@ -2707,12 +2713,12 @@
   "2025": {
    "match": 14944,
    "mismatch": 357,
-   "out_of_scope": 972
+   "out_of_scope": 971
   },
   "2026": {
-   "match": 13028,
-   "mismatch": 341,
-   "out_of_scope": 1473
+   "match": 13318,
+   "mismatch": 347,
+   "out_of_scope": 1420
   }
  },
  "timeline": "ibama_autos.DAT_HORA_AUTO_INFRACAO"

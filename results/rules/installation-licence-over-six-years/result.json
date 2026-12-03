@@ -1,7 +1,7 @@
 {
- "run_id": "45637533855",
+ "run_id": "47032730320",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/45637533855",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
  "id": "installation-licence-over-six-years",
  "rule_version": "0.3.0",
  "origin": "expert",
@@ -32,16 +32,16 @@
  "status": "evaluated",
  "reason_code": null,
  "reason": null,
- "evaluated_at": "2026-11-25T14:49:34+00:00",
- "total": 14418,
+ "evaluated_at": "2026-12-03T04:09:08+00:00",
+ "total": 14438,
  "counts": {
-  "match": 1430,
+  "match": 1431,
   "mismatch": 5,
   "key_not_found": 0,
   "missing_value": 0,
   "invalid_value": 0,
   "ambiguous_key": 0,
-  "out_of_scope": 12983
+  "out_of_scope": 13002
  },
  "signals": 5,
  "signals_by_outcome": {
@@ -56,16 +56,16 @@
   "ibama_licencas": {
    "resource": "dadosabertos.ibama.gov.br › licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama › Licenças ambientais de atividades e ...",
    "fetch_status": "ok",
-   "sha256": "c38f29c150b780e79df5ddb23474ca96047ae99036082518f0438da2701775be",
+   "sha256": "df2aa28e85e5dfe6c3f2c5d968dc7d0aa2ad4439b365fce20c17aee54ff4f41b",
    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SISLIC/sislic-licencas.csv",
    "file": "sislic-licencas.csv",
    "files": null,
    "archive_members": null,
-   "records": 14418,
+   "records": 14438,
    "members": [
     {
      "name": "sislic-licencas.csv",
-     "records": 14418
+     "records": 14438
     }
    ]
   }

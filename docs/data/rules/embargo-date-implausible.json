@@ -1,10 +1,10 @@
 {
  "rule": "embargo-date-implausible",
  "rule_version": "0.1.0",
- "evaluated_at": "2026-11-25T14:48:26+00:00",
- "run_id": "45637533855",
+ "evaluated_at": "2026-12-03T04:08:03+00:00",
+ "run_id": "47032730320",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/45637533855",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
  "numbering": "registro por arquivo (o publicado, ou cada arquivo dentro do zip); 1 = primeira linha após o cabeçalho",
  "sources": {
   "ibama_embargo": {
@@ -13,12 +13,12 @@
    "files": null,
    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO/termo_de_embargo.csv",
    "archive_members": null,
-   "sha256": "9d02ce32deb396bab674953262761fdc065e03aa1f834ac61aa9710d6ede0e5f",
-   "records": 117424
+   "sha256": "372079bc245f130f7ddd0804fa49ea3b14ea3822b347a18285f1bd88a476244e",
+   "records": 117509
   }
  },
  "counts": {
-  "match": 117416,
+  "match": 117501,
   "mismatch": 8,
   "key_not_found": 0,
   "missing_value": 0,
@@ -26,7 +26,7 @@
   "ambiguous_key": 0,
   "out_of_scope": 0
  },
- "total": 117424,
+ "total": 117509,
  "records": {
   "mismatch": {
    "termo_de_embargo.csv": [
@@ -34,22 +34,22 @@
     2,
     3,
     4,
-    117421,
-    117422,
-    117423,
-    117424
+    117506,
+    117507,
+    117508,
+    117509
    ]
   }
  },
  "members": [
   {
    "name": "termo_de_embargo.csv",
-   "records": 117424
+   "records": 117509
   }
  ],
  "by_member": {
   "termo_de_embargo.csv": {
-   "match": 117416,
+   "match": 117501,
    "mismatch": 8
   }
  },
@@ -94,7 +94,7 @@
    "match": 126
   },
   "1999": {
-   "match": 255
+   "match": 256
   },
   "2000": {
    "match": 344
@@ -103,16 +103,16 @@
    "match": 575
   },
   "2002": {
-   "match": 1355
+   "match": 1356
   },
   "2003": {
-   "match": 977
+   "match": 979
   },
   "2004": {
-   "match": 1573
+   "match": 1575
   },
   "2005": {
-   "match": 2860
+   "match": 2861
   },
   "2006": {
    "match": 5779
@@ -121,7 +121,7 @@
    "match": 7120
   },
   "2008": {
-   "match": 7641
+   "match": 7642
   },
   "2009": {
    "match": 6234
@@ -172,10 +172,10 @@
    "match": 4096
   },
   "2025": {
-   "match": 5419
+   "match": 5420
   },
   "2026": {
-   "match": 4752
+   "match": 4828
   },
   "2063": {
    "mismatch": 1
