@@ -1,8 +1,8 @@
 {
- "run_id": "47032730320",
+ "run_id": "48370930507",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
- "checked_at": "2026-12-03T04:09:10+00:00",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/48370930507",
+ "checked_at": "2026-12-09T18:20:46+00:00",
  "sources": [
   {
    "portal": "https://dadosabertos.ibama.gov.br",
@@ -11,52 +11,20 @@
    "resource_format": "CSV",
    "label": "dadosabertos.ibama.gov.br › siscites-licencas-de-fauna-e-flora-emitidas › Siscites",
    "role": "primary",
-   "status": "ok",
-   "reason": null,
+   "status": "portal_unreachable",
+   "reason": "portal não respondeu: HTTPError: HTTP 502",
    "used_by": [
     "appendix-i-wild-commercial",
     "wild-commercial-threatened-species"
    ],
    "package_show": {
-    "http_status": 200,
-    "seconds": 0.78
+    "seconds": 30.88,
+    "error": "HTTPError: HTTP 502"
    },
-   "dataset": {
-    "title": "Siscites - licenças de fauna e flora emitidas",
-    "organization": "Dados Abertos",
-    "license": "Creative Commons Atribuição",
-    "license_id": "cc-by",
-    "license_url": "http://www.opendefinition.org/licenses/cc-by",
-    "metadata_modified": "2026-05-26T13:12:40.267896"
-   },
-   "resource": {
-    "id": "dddd819f-275a-4653-9104-772dd7519e6a",
-    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/CITES/licencas.csv",
-    "name": "Siscites",
-    "metadata_modified": "2026-05-26T13:12:04.055944",
-    "last_modified": null,
-    "size_declared": null
-   },
-   "download": {
-    "http_status": 200,
-    "etag": "0x8DF50ED4FD56332",
-    "last_modified": "Thu, 03 Dec 2026 03:27:08 GMT",
-    "content_type": "application/octet-stream",
-    "served_by": "stibamadadosabertosprd.blob.core.windows.net",
-    "bytes": 107548869,
-    "sha256": "592062eb1411797308bde6671b8989af957e885bc92281c8c4ff5bf126b904a8",
-    "seconds": 8.17,
-    "mb_per_s": 13.171
-   },
-   "files": [
-    {
-     "file": "licencas.csv",
-     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/CITES/licencas.csv",
-     "resource_id": "dddd819f-275a-4653-9104-772dd7519e6a",
-     "bytes": 107548869,
-     "sha256": "592062eb1411797308bde6671b8989af957e885bc92281c8c4ff5bf126b904a8"
-    }
-   ]
+   "dataset": {},
+   "resource": {},
+   "download": {},
+   "files": []
   },
   {
    "portal": "https://dados.mma.gov.br",
@@ -72,7 +40,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 1.0
+    "seconds": 0.91
    },
    "dataset": {
     "title": "Espécies Ameaçadas",
@@ -98,8 +66,8 @@
     "served_by": "dados.mma.gov.br",
     "bytes": 172311,
     "sha256": "d05dda8ece1f7d62aabfa1326c4808d5b1738bf2e7d20e3cdf74b6cab1cd14ad",
-    "seconds": 0.82,
-    "mb_per_s": 0.211
+    "seconds": 0.73,
+    "mb_per_s": 0.236
    },
    "files": [
     {
@@ -118,53 +86,21 @@
    "resource_format": "CSV",
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-termo-de-embargo › Termos de embargo",
    "role": "primary",
-   "status": "ok",
-   "reason": null,
+   "status": "portal_unreachable",
+   "reason": "portal não respondeu: HTTPError: HTTP 502",
    "used_by": [
     "embargo-date-implausible",
     "embargo-link-without-term",
     "lifted-before-embargo"
    ],
    "package_show": {
-    "http_status": 200,
-    "seconds": 0.26
+    "seconds": 30.64,
+    "error": "HTTPError: HTTP 502"
    },
-   "dataset": {
-    "title": "Fiscalização - termo de embargo",
-    "organization": "Dados Abertos",
-    "license": "Outra (Aberta)",
-    "license_id": "other-open",
-    "license_url": null,
-    "metadata_modified": "2026-11-25T14:23:11.932367"
-   },
-   "resource": {
-    "id": "8f88b43e-287a-470b-a730-db440f9e37fa",
-    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO/termo_de_embargo.csv",
-    "name": "Termos de embargo",
-    "metadata_modified": "2026-11-25T13:45:27.721348",
-    "last_modified": null,
-    "size_declared": null
-   },
-   "download": {
-    "http_status": 200,
-    "etag": "0x8DF50F0EA298A7A",
-    "last_modified": "Thu, 03 Dec 2026 03:52:56 GMT",
-    "content_type": "application/octet-stream",
-    "served_by": "stibamadadosabertosprd.blob.core.windows.net",
-    "bytes": 215985242,
-    "sha256": "372079bc245f130f7ddd0804fa49ea3b14ea3822b347a18285f1bd88a476244e",
-    "seconds": 9.59,
-    "mb_per_s": 22.517
-   },
-   "files": [
-    {
-     "file": "termo_de_embargo.csv",
-     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO/termo_de_embargo.csv",
-     "resource_id": "8f88b43e-287a-470b-a730-db440f9e37fa",
-     "bytes": 215985242,
-     "sha256": "372079bc245f130f7ddd0804fa49ea3b14ea3822b347a18285f1bd88a476244e"
-    }
-   ]
+   "dataset": {},
+   "resource": {},
+   "download": {},
+   "files": []
   },
   {
    "portal": "https://dadosabertos.ibama.gov.br",
@@ -173,51 +109,19 @@
    "resource_format": "CSV",
    "label": "dadosabertos.ibama.gov.br › sisfauna-plantel-exato › Sisfauna - Plantel Exato",
    "role": "primary",
-   "status": "ok",
-   "reason": null,
+   "status": "portal_unreachable",
+   "reason": "portal não respondeu: HTTPError: HTTP 502",
    "used_by": [
     "stock-balance"
    ],
    "package_show": {
-    "http_status": 200,
-    "seconds": 0.24
+    "seconds": 30.77,
+    "error": "HTTPError: HTTP 502"
    },
-   "dataset": {
-    "title": "Sisfauna - Plantel Exato",
-    "organization": "Dados Abertos",
-    "license": "Other (Public Domain)",
-    "license_id": "other-pd",
-    "license_url": null,
-    "metadata_modified": "2021-09-18T12:47:31.305830"
-   },
-   "resource": {
-    "id": "a271ddd8-aac6-4b58-9017-37b57b3b80dd",
-    "url": "https://dadosabertos.ibama.gov.br/dados/RAPP/sisfaunaPlantelExato/relatorio.csv",
-    "name": "Sisfauna - Plantel Exato",
-    "metadata_modified": "2021-09-16T13:56:50.961213",
-    "last_modified": null,
-    "size_declared": null
-   },
-   "download": {
-    "http_status": 200,
-    "etag": "\"45dbabd-650f2cc5f0840\"",
-    "last_modified": "Mon, 04 May 2026 00:13:21 GMT",
-    "content_type": "text/csv",
-    "served_by": "dadosabertos.ibama.gov.br",
-    "bytes": 73251517,
-    "sha256": "26250d38da458413546d7f981ebc115f80c0d278aa5edef3304f372ff075ab8e",
-    "seconds": 1.37,
-    "mb_per_s": 53.365
-   },
-   "files": [
-    {
-     "file": "relatorio.csv",
-     "url": "https://dadosabertos.ibama.gov.br/dados/RAPP/sisfaunaPlantelExato/relatorio.csv",
-     "resource_id": "a271ddd8-aac6-4b58-9017-37b57b3b80dd",
-     "bytes": 73251517,
-     "sha256": "26250d38da458413546d7f981ebc115f80c0d278aa5edef3304f372ff075ab8e"
-    }
-   ]
+   "dataset": {},
+   "resource": {},
+   "download": {},
+   "files": []
   },
   {
    "portal": "https://dadosabertos.ibama.gov.br",
@@ -226,51 +130,19 @@
    "resource_format": "CSV",
    "label": "dadosabertos.ibama.gov.br › sisfogo-roi › ROI formato csv",
    "role": "primary",
-   "status": "ok",
-   "reason": null,
+   "status": "portal_unreachable",
+   "reason": "portal não respondeu: HTTPError: HTTP 502",
    "used_by": [
     "incident-milestones-order"
    ],
    "package_show": {
-    "http_status": 200,
-    "seconds": 0.21
+    "seconds": 31.11,
+    "error": "HTTPError: HTTP 502"
    },
-   "dataset": {
-    "title": "Sisfogo - ROI",
-    "organization": "Dados Abertos",
-    "license": "Creative Commons Atribuição",
-    "license_id": "cc-by",
-    "license_url": "http://www.opendefinition.org/licenses/cc-by",
-    "metadata_modified": "2026-11-18T15:09:56.580786"
-   },
-   "resource": {
-    "id": "c2ac514d-3701-4255-9b47-fcbb042fb9b2",
-    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SISFOGO_ROI/sisfogo_roi.csv",
-    "name": "ROI formato csv",
-    "metadata_modified": "2026-11-18T15:09:29.585498",
-    "last_modified": null,
-    "size_declared": null
-   },
-   "download": {
-    "http_status": 200,
-    "etag": "0x8DF4E917685FE73",
-    "last_modified": "Mon, 30 Nov 2026 03:24:37 GMT",
-    "content_type": "application/octet-stream",
-    "served_by": "stibamadadosabertosprd.blob.core.windows.net",
-    "bytes": 283568086,
-    "sha256": "1e26d497b332bf3dde1663524c92522343c1c6a3c1ed94444f678128dbd791a1",
-    "seconds": 13.0,
-    "mb_per_s": 21.821
-   },
-   "files": [
-    {
-     "file": "sisfogo_roi.csv",
-     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SISFOGO_ROI/sisfogo_roi.csv",
-     "resource_id": "c2ac514d-3701-4255-9b47-fcbb042fb9b2",
-     "bytes": 283568086,
-     "sha256": "1e26d497b332bf3dde1663524c92522343c1c6a3c1ed94444f678128dbd791a1"
-    }
-   ]
+   "dataset": {},
+   "resource": {},
+   "download": {},
+   "files": []
   },
   {
    "portal": "https://dadosabertos.ibama.gov.br",
@@ -279,52 +151,20 @@
    "resource_format": "CSV",
    "label": "dadosabertos.ibama.gov.br › volumes-explorados-if-100 › Volumes Explorados - IF 100%",
    "role": "primary",
-   "status": "ok",
-   "reason": null,
+   "status": "portal_unreachable",
+   "reason": "portal não respondeu: HTTPError: HTTP 502",
    "used_by": [
     "exploration-outside-validity",
     "species-not-in-commercial-timber-list"
    ],
    "package_show": {
-    "http_status": 200,
-    "seconds": 0.22
+    "seconds": 30.64,
+    "error": "HTTPError: HTTP 502"
    },
-   "dataset": {
-    "title": "Volumes Explorados - IF 100%",
-    "organization": "Dados Abertos",
-    "license": "",
-    "license_id": "",
-    "license_url": null,
-    "metadata_modified": "2026-10-08T18:26:13.316334"
-   },
-   "resource": {
-    "id": "ac345e77-863b-472c-a06a-4f171263bc70",
-    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SINAFLOR/VolumesExploradosIf100/volumes_explorados_if_100_csv.zip",
-    "name": "Volumes Explorados - IF 100%",
-    "metadata_modified": "2026-10-08T18:25:45.623139",
-    "last_modified": null,
-    "size_declared": null
-   },
-   "download": {
-    "http_status": 200,
-    "etag": "0x8DF503490622813",
-    "last_modified": "Wed, 02 Dec 2026 05:24:40 GMT",
-    "content_type": "application/octet-stream",
-    "served_by": "stibamadadosabertosprd.blob.core.windows.net",
-    "bytes": 52940787,
-    "sha256": "cc75b9acdd1b4bd044b686a084dfe439d133f76f8dc05f8860b87bfd2eb4ff54",
-    "seconds": 2.5,
-    "mb_per_s": 21.164
-   },
-   "files": [
-    {
-     "file": "volumes_explorados_if_100_csv.zip",
-     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SINAFLOR/VolumesExploradosIf100/volumes_explorados_if_100_csv.zip",
-     "resource_id": "ac345e77-863b-472c-a06a-4f171263bc70",
-     "bytes": 52940787,
-     "sha256": "cc75b9acdd1b4bd044b686a084dfe439d133f76f8dc05f8860b87bfd2eb4ff54"
-    }
-   ]
+   "dataset": {},
+   "resource": {},
+   "download": {},
+   "files": []
   },
   {
    "portal": "https://dadosabertos.ibama.gov.br",
@@ -333,52 +173,20 @@
    "resource_format": "CSV",
    "label": "dadosabertos.ibama.gov.br › sinaflor-pmfs-amazonia-legal › PMFS Amazônia Legal",
    "role": "primary",
-   "status": "ok",
-   "reason": null,
+   "status": "portal_unreachable",
+   "reason": "portal não respondeu: HTTPError: HTTP 502",
    "used_by": [
     "pmfs-intensity-manual-over-10",
     "pmfs-intensity-mechanized-over-30"
    ],
    "package_show": {
-    "http_status": 200,
-    "seconds": 0.26
+    "seconds": 30.63,
+    "error": "HTTPError: HTTP 502"
    },
-   "dataset": {
-    "title": "Sinaflor - PMFS Amazônia Legal",
-    "organization": "Dados Abertos",
-    "license": "Outra (Aberta)",
-    "license_id": "other-open",
-    "license_url": null,
-    "metadata_modified": "2026-07-08T14:25:10.129381"
-   },
-   "resource": {
-    "id": "fac201c9-8e09-49d5-9113-1608cf45b8c8",
-    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SINAFLOR/pmfs/AmazoniaLegal/pmfsAmazoniaLegal.csv",
-    "name": "PMFS Amazônia Legal",
-    "metadata_modified": "2026-07-08T14:24:45.875541",
-    "last_modified": null,
-    "size_declared": null
-   },
-   "download": {
-    "http_status": 200,
-    "etag": "0x8DF50F26B92B353",
-    "last_modified": "Thu, 03 Dec 2026 04:03:42 GMT",
-    "content_type": "application/octet-stream",
-    "served_by": "stibamadadosabertosprd.blob.core.windows.net",
-    "bytes": 6001229,
-    "sha256": "3249d137698f209cd1383414e6bde0651aaadae063018df2714b5e0dd6455051",
-    "seconds": 0.39,
-    "mb_per_s": 15.23
-   },
-   "files": [
-    {
-     "file": "pmfsAmazoniaLegal.csv",
-     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SINAFLOR/pmfs/AmazoniaLegal/pmfsAmazoniaLegal.csv",
-     "resource_id": "fac201c9-8e09-49d5-9113-1608cf45b8c8",
-     "bytes": 6001229,
-     "sha256": "3249d137698f209cd1383414e6bde0651aaadae063018df2714b5e0dd6455051"
-    }
-   ]
+   "dataset": {},
+   "resource": {},
+   "download": {},
+   "files": []
   },
   {
    "portal": "https://dados.florestal.gov.br",
@@ -394,7 +202,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.82
+    "seconds": 0.74
    },
    "dataset": {
     "title": "Espécies florestais madeireiras comerciais",
@@ -420,8 +228,8 @@
     "served_by": "dados.florestal.gov.br",
     "bytes": 52331,
     "sha256": "5ff3e04290644e5b739a354d1e452ca8c78a9ecb9a6b0e7c10df30f07d36f64d",
-    "seconds": 0.67,
-    "mb_per_s": 0.078
+    "seconds": 0.53,
+    "mb_per_s": 0.098
    },
    "files": [
     {
@@ -440,8 +248,8 @@
    "resource_format": "CSV",
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração",
    "role": "primary",
-   "status": "ok",
-   "reason": null,
+   "status": "portal_unreachable",
+   "reason": "portal não respondeu: HTTPError: HTTP 502",
    "used_by": [
     "act-end-before-start",
     "biomes-without-infraction",
@@ -459,45 +267,13 @@
     "term-without-infraction"
    ],
    "package_show": {
-    "http_status": 200,
-    "seconds": 0.26
+    "seconds": 30.61,
+    "error": "HTTPError: HTTP 502"
    },
-   "dataset": {
-    "title": "Fiscalização - Auto de infração",
-    "organization": "Dados Abertos",
-    "license": "Outra (Aberta)",
-    "license_id": "other-open",
-    "license_url": null,
-    "metadata_modified": "2026-11-25T17:42:15.789945"
-   },
-   "resource": {
-    "id": "b2aba344-95df-43c0-b2ba-f4353cfd9a00",
-    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/auto_infracao/auto_infracao_csv.zip",
-    "name": "Autos de infração",
-    "metadata_modified": "2026-11-25T17:34:16.079509",
-    "last_modified": null,
-    "size_declared": null
-   },
-   "download": {
-    "http_status": 200,
-    "etag": "0x8DF502F4132E312",
-    "last_modified": "Wed, 02 Dec 2026 04:46:39 GMT",
-    "content_type": "application/octet-stream",
-    "served_by": "stibamadadosabertosprd.blob.core.windows.net",
-    "bytes": 124003292,
-    "sha256": "5ac4426f693445211abdf93d6c2e7236f9af150ee20663ff4bd912092c31df48",
-    "seconds": 5.95,
-    "mb_per_s": 20.846
-   },
-   "files": [
-    {
-     "file": "auto_infracao_csv.zip",
-     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/auto_infracao/auto_infracao_csv.zip",
-     "resource_id": "b2aba344-95df-43c0-b2ba-f4353cfd9a00",
-     "bytes": 124003292,
-     "sha256": "5ac4426f693445211abdf93d6c2e7236f9af150ee20663ff4bd912092c31df48"
-    }
-   ]
+   "dataset": {},
+   "resource": {},
+   "download": {},
+   "files": []
   },
   {
    "portal": "https://dadosabertos.ibama.gov.br",
@@ -506,23 +282,16 @@
    "resource_format": "CSV",
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - biomas",
    "role": "primary",
-   "status": "resource_not_found",
-   "reason": "0 recursos com nome 'Autos de infração - biomas' e formato CSV; disponíveis: ['Autos de infração (CSV)', 'Autos de infração (XML)', 'Autos de infração (JSON)', 'Metadados - Auto de infração (CSV)', 'Enquadramento legal (CSV)', 'Enquadramento legal (XML)', 'Enquadramento legal (JSON)', 'Metadados - Enquadramento legal (CSV)', 'Enquadramento Sabiá/AIe Mob (CSV)', 'Enquadramento Sabiá/AIe Mob (XML)', 'Enquadramento Sabiá/AIe Mob (JSON)', 'Metadados - Enquadramento Sabiá AIe Mob (CSV)', 'Enquadramento Complementar (CSV)', 'Enquadramento Complementar (XML)', 'Enquadramento Complementar (JSON)', 'Me",
+   "status": "portal_unreachable",
+   "reason": "portal não respondeu: HTTPError: HTTP 502",
    "used_by": [
     "biomes-without-infraction"
    ],
    "package_show": {
-    "http_status": 200,
-    "seconds": 0.24
+    "seconds": 30.65,
+    "error": "HTTPError: HTTP 502"
    },
-   "dataset": {
-    "title": "Fiscalização - Auto de infração",
-    "organization": "Dados Abertos",
-    "license": "Outra (Aberta)",
-    "license_id": "other-open",
-    "license_url": null,
-    "metadata_modified": "2026-11-25T17:42:15.789945"
-   },
+   "dataset": {},
    "resource": {},
    "download": {},
    "files": []
@@ -534,23 +303,16 @@
    "resource_format": "CSV",
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - enquadramento legal",
    "role": "primary",
-   "status": "resource_not_found",
-   "reason": "0 recursos com nome 'Autos de infração - enquadramento legal' e formato CSV; disponíveis: ['Autos de infração (CSV)', 'Autos de infração (XML)', 'Autos de infração (JSON)', 'Metadados - Auto de infração (CSV)', 'Enquadramento legal (CSV)', 'Enquadramento legal (XML)', 'Enquadramento legal (JSON)', 'Metadados - Enquadramento legal (CSV)', 'Enquadramento Sabiá/AIe Mob (CSV)', 'Enquadramento Sabiá/AIe Mob (XML)', 'Enquadramento Sabiá/AIe Mob (JSON)', 'Metadados - Enquadramento Sabiá AIe Mob (CSV)', 'Enquadramento Complementar (CSV)', 'Enquadramento Complementar (XML)', 'Enquadramento Complementar",
+   "status": "portal_unreachable",
+   "reason": "portal não respondeu: HTTPError: HTTP 502",
    "used_by": [
     "legal-basis-without-infraction"
    ],
    "package_show": {
-    "http_status": 200,
-    "seconds": 0.23
+    "seconds": 30.95,
+    "error": "HTTPError: HTTP 502"
    },
-   "dataset": {
-    "title": "Fiscalização - Auto de infração",
-    "organization": "Dados Abertos",
-    "license": "Outra (Aberta)",
-    "license_id": "other-open",
-    "license_url": null,
-    "metadata_modified": "2026-11-25T17:42:15.789945"
-   },
+   "dataset": {},
    "resource": {},
    "download": {},
    "files": []
@@ -562,53 +324,21 @@
    "resource_format": "CSV",
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-termo-de-apreensao › Termo de apreensão",
    "role": "primary",
-   "status": "ok",
-   "reason": null,
+   "status": "portal_unreachable",
+   "reason": "portal não respondeu: HTTPError: HTTP 502",
    "used_by": [
     "seizure-coordinates-missing-or-zero",
     "seizure-link-without-term",
     "term-without-infraction"
    ],
    "package_show": {
-    "http_status": 200,
-    "seconds": 0.32
+    "seconds": 30.9,
+    "error": "HTTPError: HTTP 502"
    },
-   "dataset": {
-    "title": "Fiscalização - termo de apreensão",
-    "organization": "Dados Abertos",
-    "license": "Outra (Domínio Público)",
-    "license_id": "other-pd",
-    "license_url": null,
-    "metadata_modified": "2026-12-01T18:47:56.151465"
-   },
-   "resource": {
-    "id": "3364a902-067a-469a-bd9a-b865d234eed9",
-    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/FISCALIZACAO/TERMO_APREENSAO/termo_de_apreensao.csv",
-    "name": "Termo de apreensão",
-    "metadata_modified": "2026-11-18T13:51:22.064650",
-    "last_modified": null,
-    "size_declared": null
-   },
-   "download": {
-    "http_status": 200,
-    "etag": "0x8DF3BE6DAE17F88",
-    "last_modified": "Fri, 06 Nov 2026 09:18:01 GMT",
-    "content_type": "application/octet-stream",
-    "served_by": "stibamadadosabertosprd.blob.core.windows.net",
-    "bytes": 117366242,
-    "sha256": "f92db55212b73e4be92a3e9777f3d7b3415a77bb0f029da9ea7404b11c96a8ec",
-    "seconds": 5.41,
-    "mb_per_s": 21.697
-   },
-   "files": [
-    {
-     "file": "termo_de_apreensao.csv",
-     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/FISCALIZACAO/TERMO_APREENSAO/termo_de_apreensao.csv",
-     "resource_id": "3364a902-067a-469a-bd9a-b865d234eed9",
-     "bytes": 117366242,
-     "sha256": "f92db55212b73e4be92a3e9777f3d7b3415a77bb0f029da9ea7404b11c96a8ec"
-    }
-   ]
+   "dataset": {},
+   "resource": {},
+   "download": {},
+   "files": []
   },
   {
    "portal": "https://dadosabertos.ibama.gov.br",
@@ -617,23 +347,16 @@
    "resource_format": "CSV",
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - espécimes",
    "role": "primary",
-   "status": "resource_not_found",
-   "reason": "0 recursos com nome 'Autos de infração - espécimes' e formato CSV; disponíveis: ['Autos de infração (CSV)', 'Autos de infração (XML)', 'Autos de infração (JSON)', 'Metadados - Auto de infração (CSV)', 'Enquadramento legal (CSV)', 'Enquadramento legal (XML)', 'Enquadramento legal (JSON)', 'Metadados - Enquadramento legal (CSV)', 'Enquadramento Sabiá/AIe Mob (CSV)', 'Enquadramento Sabiá/AIe Mob (XML)', 'Enquadramento Sabiá/AIe Mob (JSON)', 'Metadados - Enquadramento Sabiá AIe Mob (CSV)', 'Enquadramento Complementar (CSV)', 'Enquadramento Complementar (XML)', 'Enquadramento Complementar (JSON)', ",
+   "status": "portal_unreachable",
+   "reason": "portal não respondeu: HTTPError: HTTP 502",
    "used_by": [
     "species-without-infraction"
    ],
    "package_show": {
-    "http_status": 200,
-    "seconds": 0.41
+    "seconds": 30.75,
+    "error": "HTTPError: HTTP 502"
    },
-   "dataset": {
-    "title": "Fiscalização - Auto de infração",
-    "organization": "Dados Abertos",
-    "license": "Outra (Aberta)",
-    "license_id": "other-open",
-    "license_url": null,
-    "metadata_modified": "2026-11-25T17:42:15.789945"
-   },
+   "dataset": {},
    "resource": {},
    "download": {},
    "files": []
@@ -645,51 +368,19 @@
    "resource_format": "CSV",
    "label": "dadosabertos.ibama.gov.br › ato-declaratorio-ambiental-ada › Ato Declaratório Ambiental (ADA)",
    "role": "primary",
-   "status": "ok",
-   "reason": null,
+   "status": "portal_unreachable",
+   "reason": "portal não respondeu: HTTPError: HTTP 502",
    "used_by": [
     "declared-areas-above-property"
    ],
    "package_show": {
-    "http_status": 200,
-    "seconds": 0.22
+    "seconds": 31.13,
+    "error": "HTTPError: HTTP 502"
    },
-   "dataset": {
-    "title": "Ato Declaratório Ambiental (ADA)",
-    "organization": "Dados Abertos",
-    "license": "Creative Commons Atribuição",
-    "license_id": "cc-by",
-    "license_url": "http://www.opendefinition.org/licenses/cc-by",
-    "metadata_modified": "2026-07-08T20:23:25.937923"
-   },
-   "resource": {
-    "id": "09494a73-726a-4341-92ca-b97cf35914b2",
-    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/ADA/atoDeclaratorio/ADA_atoDeclaratorio_csv.zip",
-    "name": "Ato Declaratório Ambiental (ADA)",
-    "metadata_modified": "2026-07-08T20:22:30.700745",
-    "last_modified": null,
-    "size_declared": null
-   },
-   "download": {
-    "http_status": 200,
-    "etag": "0x8DF4E9A3D3B83BB",
-    "last_modified": "Mon, 30 Nov 2026 04:27:26 GMT",
-    "content_type": "application/octet-stream",
-    "served_by": "stibamadadosabertosprd.blob.core.windows.net",
-    "bytes": 370433385,
-    "sha256": "8d15e142f3ecec5bd7de382dbdda79dde3b3b6f11fd41bc3dcd4c6b4b282cfc2",
-    "seconds": 16.83,
-    "mb_per_s": 22.007
-   },
-   "files": [
-    {
-     "file": "ADA_atoDeclaratorio_csv.zip",
-     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/ADA/atoDeclaratorio/ADA_atoDeclaratorio_csv.zip",
-     "resource_id": "09494a73-726a-4341-92ca-b97cf35914b2",
-     "bytes": 370433385,
-     "sha256": "8d15e142f3ecec5bd7de382dbdda79dde3b3b6f11fd41bc3dcd4c6b4b282cfc2"
-    }
-   ]
+   "dataset": {},
+   "resource": {},
+   "download": {},
+   "files": []
   },
   {
    "portal": "https://dadosabertos.ibama.gov.br",
@@ -698,8 +389,8 @@
    "resource_format": "CSV",
    "label": "dadosabertos.ibama.gov.br › licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama › Licenças ambientais de atividades e ...",
    "role": "primary",
-   "status": "ok",
-   "reason": null,
+   "status": "portal_unreachable",
+   "reason": "portal não respondeu: HTTPError: HTTP 502",
    "used_by": [
     "expiry-before-issue",
     "installation-licence-over-six-years",
@@ -707,45 +398,13 @@
     "preliminary-licence-over-five-years"
    ],
    "package_show": {
-    "http_status": 200,
-    "seconds": 0.22
+    "seconds": 30.59,
+    "error": "HTTPError: HTTP 502"
    },
-   "dataset": {
-    "title": "Licenças ambientais de atividades e empreendimentos licenciados pelo Ibama",
-    "organization": "Dados Abertos",
-    "license": "Outra (Domínio Público)",
-    "license_id": "other-pd",
-    "license_url": null,
-    "metadata_modified": "2026-05-29T14:52:56.059419"
-   },
-   "resource": {
-    "id": "9e4873d3-10d8-464f-a883-88be3b3abf06",
-    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SISLIC/sislic-licencas.csv",
-    "name": "Licenças ambientais de atividades e ...",
-    "metadata_modified": "2026-05-29T14:52:20.514226",
-    "last_modified": null,
-    "size_declared": null
-   },
-   "download": {
-    "http_status": 200,
-    "etag": "0x8DF50F27F175659",
-    "last_modified": "Thu, 03 Dec 2026 04:04:15 GMT",
-    "content_type": "application/octet-stream",
-    "served_by": "stibamadadosabertosprd.blob.core.windows.net",
-    "bytes": 3363513,
-    "sha256": "df2aa28e85e5dfe6c3f2c5d968dc7d0aa2ad4439b365fce20c17aee54ff4f41b",
-    "seconds": 0.22,
-    "mb_per_s": 15.106
-   },
-   "files": [
-    {
-     "file": "sislic-licencas.csv",
-     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SISLIC/sislic-licencas.csv",
-     "resource_id": "9e4873d3-10d8-464f-a883-88be3b3abf06",
-     "bytes": 3363513,
-     "sha256": "df2aa28e85e5dfe6c3f2c5d968dc7d0aa2ad4439b365fce20c17aee54ff4f41b"
-    }
-   ]
+   "dataset": {},
+   "resource": {},
+   "download": {},
+   "files": []
   },
   {
    "portal": "https://dadosabertos.ibama.gov.br",
@@ -754,52 +413,20 @@
    "resource_format": "CSV",
    "label": "dadosabertos.ibama.gov.br › julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama › Volume de Julgamento de Auto de Infração",
    "role": "primary",
-   "status": "ok",
-   "reason": null,
+   "status": "portal_unreachable",
+   "reason": "portal não respondeu: HTTPError: HTTP 502",
    "used_by": [
     "appeal-before-main-judgment",
     "main-judgment-before-infraction"
    ],
    "package_show": {
-    "http_status": 200,
-    "seconds": 0.22
+    "seconds": 30.61,
+    "error": "HTTPError: HTTP 502"
    },
-   "dataset": {
-    "title": "Julgamentos de Auto de Infração - Realizado no âmbito do IBAMA",
-    "organization": "Dados Abertos",
-    "license": "Outra (Aberta)",
-    "license_id": "other-open",
-    "license_url": null,
-    "metadata_modified": "2026-11-18T14:08:01.068236"
-   },
-   "resource": {
-    "id": "6fe07a2f-718a-4d04-a386-2a1cd3e96afb",
-    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/JULGAMENTOS_AUTO_INFRACAO_REALIZADO_AMBITO_IBAMA/julgamentos_auto_infracao_realizado_ambito_ibama_csv.zip",
-    "name": "Volume de Julgamento de Auto de Infração",
-    "metadata_modified": "2026-11-18T14:07:29.363903",
-    "last_modified": null,
-    "size_declared": null
-   },
-   "download": {
-    "http_status": 200,
-    "etag": "0x8DF505374E2C1F0",
-    "last_modified": "Wed, 02 Dec 2026 09:05:48 GMT",
-    "content_type": "application/octet-stream",
-    "served_by": "stibamadadosabertosprd.blob.core.windows.net",
-    "bytes": 12000130,
-    "sha256": "fa40b8bdc0130db70b32e009cb15b14abcd7174bf0b84e60c1f7861b113904dd",
-    "seconds": 0.6,
-    "mb_per_s": 19.86
-   },
-   "files": [
-    {
-     "file": "julgamentos_auto_infracao_realizado_ambito_ibama_csv.zip",
-     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/JULGAMENTOS_AUTO_INFRACAO_REALIZADO_AMBITO_IBAMA/julgamentos_auto_infracao_realizado_ambito_ibama_csv.zip",
-     "resource_id": "6fe07a2f-718a-4d04-a386-2a1cd3e96afb",
-     "bytes": 12000130,
-     "sha256": "fa40b8bdc0130db70b32e009cb15b14abcd7174bf0b84e60c1f7861b113904dd"
-    }
-   ]
+   "dataset": {},
+   "resource": {},
+   "download": {},
+   "files": []
   },
   {
    "portal": "https://dadosabertos.ibama.gov.br",
@@ -808,24 +435,17 @@
    "resource_format": "CSV",
    "label": "dadosabertos.ibama.gov.br › arrecadacao-de-multas-ambientais-bens-tutelados › Arrecadação de Multas por Bens Tutelados",
    "role": "primary",
-   "status": "resource_not_found",
-   "reason": "0 recursos com nome 'Arrecadação de Multas por Bens Tutelados' e formato CSV; disponíveis: ['Arrecadação de multas ambientais por bens (CSV)', 'Arrecadação de multas ambientais por bens (JSON)', 'Arrecadação de multas ambientais por bens  (XML)', 'Metadados - Arrecadação de Multas Ambientais por Bens (CSV)']",
+   "status": "portal_unreachable",
+   "reason": "portal não respondeu: HTTPError: HTTP 502",
    "used_by": [
     "paid-ten-times-original",
     "payment-before-infraction"
    ],
    "package_show": {
-    "http_status": 200,
-    "seconds": 0.21
+    "seconds": 30.78,
+    "error": "HTTPError: HTTP 502"
    },
-   "dataset": {
-    "title": "Arrecadação de Multas Ambientais Bens tutelados",
-    "organization": "Dados Abertos",
-    "license": "Outra (Aberta)",
-    "license_id": "other-open",
-    "license_url": null,
-    "metadata_modified": "2026-11-25T14:40:02.581985"
-   },
+   "dataset": {},
    "resource": {},
    "download": {},
    "files": []
@@ -837,51 +457,19 @@
    "resource_format": "CSV",
    "label": "dadosabertos.ibama.gov.br › relatorios-de-comercializacao-de-agrotoxicos › Dados - CSV",
    "role": "primary",
-   "status": "ok",
-   "reason": null,
+   "status": "portal_unreachable",
+   "reason": "portal não respondeu: HTTPError: HTTP 502",
    "used_by": [
     "ingredient-without-registered-technical-product"
    ],
    "package_show": {
-    "http_status": 200,
-    "seconds": 0.89
+    "seconds": 30.6,
+    "error": "HTTPError: HTTP 502"
    },
-   "dataset": {
-    "title": "Relatórios de Comercialização de Agrotóxicos",
-    "organization": "Dados Abertos",
-    "license": "",
-    "license_id": "",
-    "license_url": null,
-    "metadata_modified": "2026-08-17T13:55:43.962052"
-   },
-   "resource": {
-    "id": "5baa8719-cbc7-4a31-956c-d8d016ab5672",
-    "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/AGROTOXICOS/RelatoriosdeComercializacaodeAgrotoxicos/relatorios_comercializacao_agrotoxicos.csv",
-    "name": "Dados - CSV",
-    "metadata_modified": "2026-08-17T13:54:52.498258",
-    "last_modified": null,
-    "size_declared": null
-   },
-   "download": {
-    "http_status": 200,
-    "etag": "0x8DF502F83F58CFD",
-    "last_modified": "Wed, 02 Dec 2026 04:48:31 GMT",
-    "content_type": "application/octet-stream",
-    "served_by": "stibamadadosabertosprd.blob.core.windows.net",
-    "bytes": 13576794,
-    "sha256": "a36990d7f2972d1d0e1ad46f8a32879139ed0d3896166e2673de67e7c4424ed1",
-    "seconds": 0.77,
-    "mb_per_s": 17.6
-   },
-   "files": [
-    {
-     "file": "relatorios_comercializacao_agrotoxicos.csv",
-     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/AGROTOXICOS/RelatoriosdeComercializacaodeAgrotoxicos/relatorios_comercializacao_agrotoxicos.csv",
-     "resource_id": "5baa8719-cbc7-4a31-956c-d8d016ab5672",
-     "bytes": 13576794,
-     "sha256": "a36990d7f2972d1d0e1ad46f8a32879139ed0d3896166e2673de67e7c4424ed1"
-    }
-   ]
+   "dataset": {},
+   "resource": {},
+   "download": {},
+   "files": []
   },
   {
    "portal": "https://dados.agricultura.gov.br",
@@ -897,7 +485,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 1.03
+    "seconds": 0.9
    },
    "dataset": {
     "title": "Sistema de Agrotóxicos Fitossanitários - Agrofit",
@@ -905,34 +493,34 @@
     "license": "Creative Commons Attribution",
     "license_id": "cc-by",
     "license_url": "http://www.opendefinition.org/licenses/cc-by",
-    "metadata_modified": "2026-12-02T12:30:21.803581"
+    "metadata_modified": "2026-12-09T12:30:46.957024"
    },
    "resource": {
     "id": "a200c70b-e025-4a9a-be1b-ec7275d7921f",
     "url": "https://dados.agricultura.gov.br/dataset/6c913699-e82e-4da3-a0a1-fb6c431e367f/resource/a200c70b-e025-4a9a-be1b-ec7275d7921f/download/agrofitprodutostecnicos.csv",
     "name": "Produto Técnico",
     "metadata_modified": null,
-    "last_modified": "2026-12-02T12:30:21.791746",
+    "last_modified": "2026-12-09T12:30:46.944681",
     "size_declared": null
    },
    "download": {
     "http_status": 200,
-    "etag": "\"1796214621.91-729821\"",
-    "last_modified": "Wed, 02 Dec 2026 12:30:21 GMT",
+    "etag": "\"1796819447.04-729416\"",
+    "last_modified": "Wed, 09 Dec 2026 12:30:47 GMT",
     "content_type": "text/csv",
     "served_by": "dados.agricultura.gov.br",
-    "bytes": 729821,
-    "sha256": "2e38c2df0ec3b41870f263ef79b14e5fa131cc956a7c2fe3dd331b8d353a3a4c",
-    "seconds": 1.2,
-    "mb_per_s": 0.607
+    "bytes": 729416,
+    "sha256": "9474f853b42fc26b7a6cbc5071bbbb1ed2fb5eeba32dfdfcdcffdee109a74c10",
+    "seconds": 0.76,
+    "mb_per_s": 0.965
    },
    "files": [
     {
      "file": "agrofitprodutostecnicos.csv",
      "url": "https://dados.agricultura.gov.br/dataset/6c913699-e82e-4da3-a0a1-fb6c431e367f/resource/a200c70b-e025-4a9a-be1b-ec7275d7921f/download/agrofitprodutostecnicos.csv",
      "resource_id": "a200c70b-e025-4a9a-be1b-ec7275d7921f",
-     "bytes": 729821,
-     "sha256": "2e38c2df0ec3b41870f263ef79b14e5fa131cc956a7c2fe3dd331b8d353a3a4c"
+     "bytes": 729416,
+     "sha256": "9474f853b42fc26b7a6cbc5071bbbb1ed2fb5eeba32dfdfcdcffdee109a74c10"
     }
    ]
   },
@@ -950,7 +538,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.4
+    "seconds": 0.24
    },
    "dataset": {
     "title": "Códigos oficiais de UF e municípios segundo o TSE e o IBGE",
@@ -970,22 +558,22 @@
    },
    "download": {
     "http_status": 200,
-    "etag": "\"21f40-6618218609bb5\"",
-    "last_modified": "Mon, 30 Nov 2026 17:54:02 GMT",
+    "etag": "\"21f3d-661f5da5b6225\"",
+    "last_modified": "Sun, 06 Dec 2026 12:00:18 GMT",
     "content_type": "application/zip",
     "served_by": "cdn.tse.jus.br",
-    "bytes": 139072,
-    "sha256": "1b9fff91d9545c573c779d4f45826b3c97514be8b1196333185c1bf7813bc306",
-    "seconds": 1.37,
-    "mb_per_s": 0.102
+    "bytes": 139069,
+    "sha256": "a63c7b0619f0f8fdb2efa8fa7c8f5710a63c7c89aad646d97da140d8a974f105",
+    "seconds": 1.42,
+    "mb_per_s": 0.098
    },
    "files": [
     {
      "file": "municipio_tse_ibge.zip",
      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/municipio_tse_ibge/municipio_tse_ibge.zip",
      "resource_id": "c6c767d7-f341-4256-8dff-010683a9c796",
-     "bytes": 139072,
-     "sha256": "1b9fff91d9545c573c779d4f45826b3c97514be8b1196333185c1bf7813bc306"
+     "bytes": 139069,
+     "sha256": "a63c7b0619f0f8fdb2efa8fa7c8f5710a63c7c89aad646d97da140d8a974f105"
     }
    ]
   }

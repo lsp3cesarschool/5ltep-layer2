@@ -6390,5 +6390,264 @@
    "bytes_processed": 1381132621,
    "outputs_s": 0.61
   }
+ },
+ {
+  "run_id": "48370930507",
+  "environment": "github-actions",
+  "at": "2026-12-09T18:20:46+00:00",
+  "rules": {
+   "appendix-i-wild-commercial": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "wild-commercial-threatened-species": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "embargo-date-implausible": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "lifted-before-embargo": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "stock-balance": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "incident-milestones-order": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "exploration-outside-validity": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "pmfs-intensity-manual-over-10": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "pmfs-intensity-mechanized-over-30": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "species-not-in-commercial-timber-list": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "act-end-before-start": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "biomes-without-infraction": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "embargo-link-without-term": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "fact-after-issue": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "fine-outside-legal-limits": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "infraction-coordinates-missing-or-zero": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "issued-over-five-years-after-fact": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "legal-basis-without-infraction": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "notice-before-issue": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "notice-date-implausible": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "seizure-link-without-term": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "species-without-infraction": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "declared-areas-above-property": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "expiry-before-issue": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "installation-licence-over-six-years": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "operation-licence-over-ten-years": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "preliminary-licence-over-five-years": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "appeal-before-main-judgment": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "main-judgment-before-infraction": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "paid-ten-times-original": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "payment-before-infraction": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "ingredient-without-registered-technical-product": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "seizure-coordinates-missing-or-zero": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "term-without-infraction": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   },
+   "municipality-state": {
+    "status": "not_evaluated",
+    "reason_code": "source_portal_unreachable",
+    "total": null,
+    "counts": null
+   }
+  },
+  "sources": {
+   "dadosabertos.ibama.gov.br › siscites-licencas-de-fauna-e-flora-emitidas › Siscites": "portal_unreachable",
+   "dados.mma.gov.br › especies-ameacadas › FAUNA - Lista de Espécies Ameaçadas - 2021.csv": "ok",
+   "dadosabertos.ibama.gov.br › fiscalizacao-termo-de-embargo › Termos de embargo": "portal_unreachable",
+   "dadosabertos.ibama.gov.br › sisfauna-plantel-exato › Sisfauna - Plantel Exato": "portal_unreachable",
+   "dadosabertos.ibama.gov.br › sisfogo-roi › ROI formato csv": "portal_unreachable",
+   "dadosabertos.ibama.gov.br › volumes-explorados-if-100 › Volumes Explorados - IF 100%": "portal_unreachable",
+   "dadosabertos.ibama.gov.br › sinaflor-pmfs-amazonia-legal › PMFS Amazônia Legal": "portal_unreachable",
+   "dados.florestal.gov.br › especies-florestais-madeireiras-comerciais › Dados_abertos_especies_madeireiras_SNIF_fonte_LPF_SFB": "ok",
+   "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração": "portal_unreachable",
+   "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - biomas": "portal_unreachable",
+   "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - enquadramento legal": "portal_unreachable",
+   "dadosabertos.ibama.gov.br › fiscalizacao-termo-de-apreensao › Termo de apreensão": "portal_unreachable",
+   "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - espécimes": "portal_unreachable",
+   "dadosabertos.ibama.gov.br › ato-declaratorio-ambiental-ada › Ato Declaratório Ambiental (ADA)": "portal_unreachable",
+   "dadosabertos.ibama.gov.br › licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama › Licenças ambientais de atividades e ...": "portal_unreachable",
+   "dadosabertos.ibama.gov.br › julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama › Volume de Julgamento de Auto de Infração": "portal_unreachable",
+   "dadosabertos.ibama.gov.br › arrecadacao-de-multas-ambientais-bens-tutelados › Arrecadação de Multas por Bens Tutelados": "portal_unreachable",
+   "dadosabertos.ibama.gov.br › relatorios-de-comercializacao-de-agrotoxicos › Dados - CSV": "portal_unreachable",
+   "dados.agricultura.gov.br › sistema-de-agrotoxicos-fitossanitarios-agrofit › Produto Técnico": "ok",
+   "dadosabertos.tse.jus.br › codigos-oficiais-de-uf-e-municipios-segundo-o-tse-e-o-ibge › Códigos oficiais de UF e municípios segundo o TSE e o IBGE": "ok"
+  },
+  "download_speed": {
+   "primary": {
+    "resources": 0,
+    "bytes": 0,
+    "seconds": 0,
+    "mb_per_s": null
+   },
+   "secondary": {
+    "resources": 4,
+    "bytes": 1093127,
+    "seconds": 3.44,
+    "mb_per_s": 0.318
+   }
+  },
+  "timings": {
+   "download_s": 498.49,
+   "processing_s": 0.0,
+   "bytes_processed": 1093127,
+   "outputs_s": 0.1
+  }
  }
 ]

@@ -1,7 +1,7 @@
 {
- "run_id": "47032730320",
+ "run_id": "48370930507",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/48370930507",
  "id": "wild-commercial-threatened-species",
  "rule_version": "0.1.0",
  "origin": "cross_reference",
@@ -32,45 +32,18 @@
    "label": "dados.mma.gov.br › especies-ameacadas › FAUNA - Lista de Espécies Ameaçadas - 2021.csv"
   }
  ],
- "status": "evaluated",
- "reason_code": null,
- "reason": null,
- "evaluated_at": "2026-12-03T04:08:01+00:00",
- "total": 260325,
- "counts": {
-  "match": 104276,
-  "mismatch": 1716,
-  "key_not_found": 0,
-  "missing_value": 0,
-  "invalid_value": 0,
-  "ambiguous_key": 0,
-  "out_of_scope": 154333
- },
- "signals": 1716,
- "signals_by_outcome": {
-  "mismatch": 1716,
-  "key_not_found": 0,
-  "missing_value": 0,
-  "invalid_value": 0,
-  "ambiguous_key": 0
- },
- "list": "rules/wild-commercial-threatened-species.json",
+ "status": "not_evaluated",
+ "reason_code": "source_portal_unreachable",
+ "reason": "fonte \"ibama_siscites\" (dadosabertos.ibama.gov.br › siscites-licencas-de-fauna-e-flora-emitidas › Siscites): portal não respondeu: HTTPError: HTTP 502",
  "sources": {
   "ibama_siscites": {
    "resource": "dadosabertos.ibama.gov.br › siscites-licencas-de-fauna-e-flora-emitidas › Siscites",
-   "fetch_status": "ok",
-   "sha256": "592062eb1411797308bde6671b8989af957e885bc92281c8c4ff5bf126b904a8",
-   "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/CITES/licencas.csv",
-   "file": "licencas.csv",
+   "fetch_status": "portal_unreachable",
+   "sha256": null,
+   "url": null,
+   "file": null,
    "files": null,
-   "archive_members": null,
-   "records": 260325,
-   "members": [
-    {
-     "name": "licencas.csv",
-     "records": 260325
-    }
-   ]
+   "archive_members": null
   },
   "mma_fauna_ameacada": {
    "resource": "dados.mma.gov.br › especies-ameacadas › FAUNA - Lista de Espécies Ameaçadas - 2021.csv",
@@ -79,14 +52,7 @@
    "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/544f9312-d4c6-4d12-b6ac-51bf3039bbb7/download/fauna-ameacada-2021.csv",
    "file": "fauna-ameacada-2021.csv",
    "files": null,
-   "archive_members": null,
-   "records": 1407,
-   "members": [
-    {
-     "name": "fauna-ameacada-2021.csv",
-     "records": 1407
-    }
-   ]
+   "archive_members": null
   }
  }
 }

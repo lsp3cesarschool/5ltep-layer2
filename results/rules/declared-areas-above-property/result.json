@@ -1,7 +1,7 @@
 {
- "run_id": "47032730320",
+ "run_id": "48370930507",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/48370930507",
  "id": "declared-areas-above-property",
  "rule_version": "0.1.0",
  "origin": "expert",
@@ -27,161 +27,18 @@
    "label": "dadosabertos.ibama.gov.br › ato-declaratorio-ambiental-ada › Ato Declaratório Ambiental (ADA)"
   }
  ],
- "status": "evaluated",
- "reason_code": null,
- "reason": null,
- "evaluated_at": "2026-12-03T04:09:08+00:00",
- "total": 6206866,
- "counts": {
-  "match": 6160360,
-  "mismatch": 29980,
-  "key_not_found": 0,
-  "missing_value": 16526,
-  "invalid_value": 0,
-  "ambiguous_key": 0,
-  "out_of_scope": 0
- },
- "signals": 46506,
- "signals_by_outcome": {
-  "mismatch": 29980,
-  "key_not_found": 0,
-  "missing_value": 16526,
-  "invalid_value": 0,
-  "ambiguous_key": 0
- },
- "list": "rules/declared-areas-above-property.json",
+ "status": "not_evaluated",
+ "reason_code": "source_portal_unreachable",
+ "reason": "fonte \"ibama_ada\" (dadosabertos.ibama.gov.br › ato-declaratorio-ambiental-ada › Ato Declaratório Ambiental (ADA)): portal não respondeu: HTTPError: HTTP 502",
  "sources": {
   "ibama_ada": {
    "resource": "dadosabertos.ibama.gov.br › ato-declaratorio-ambiental-ada › Ato Declaratório Ambiental (ADA)",
-   "fetch_status": "ok",
-   "sha256": "8d15e142f3ecec5bd7de382dbdda79dde3b3b6f11fd41bc3dcd4c6b4b282cfc2",
-   "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/ADA/atoDeclaratorio/ADA_atoDeclaratorio_csv.zip",
-   "file": "ADA_atoDeclaratorio_csv.zip",
+   "fetch_status": "portal_unreachable",
+   "sha256": null,
+   "url": null,
+   "file": null,
    "files": null,
-   "archive_members": "ADA_atoDeclaratorio_*.csv",
-   "records": 6206866,
-   "members": [
-    {
-     "name": "ADA_atoDeclaratorio_1997.csv",
-     "records": 83293
-    },
-    {
-     "name": "ADA_atoDeclaratorio_1998.csv",
-     "records": 18407
-    },
-    {
-     "name": "ADA_atoDeclaratorio_1999.csv",
-     "records": 2738
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2000.csv",
-     "records": 4640
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2001.csv",
-     "records": 12600
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2002.csv",
-     "records": 4513
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2003.csv",
-     "records": 43609
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2004.csv",
-     "records": 16977
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2005.csv",
-     "records": 12819
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2006.csv",
-     "records": 22189
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2007.csv",
-     "records": 136379
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2008.csv",
-     "records": 195281
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2009.csv",
-     "records": 233448
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2010.csv",
-     "records": 233168
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2011.csv",
-     "records": 252725
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2012.csv",
-     "records": 249511
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2013.csv",
-     "records": 253213
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2014.csv",
-     "records": 247048
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2015.csv",
-     "records": 274689
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2016.csv",
-     "records": 303207
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2017.csv",
-     "records": 318338
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2018.csv",
-     "records": 330971
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2019.csv",
-     "records": 388571
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2020.csv",
-     "records": 390775
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2021.csv",
-     "records": 411568
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2022.csv",
-     "records": 441339
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2023.csv",
-     "records": 484236
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2024.csv",
-     "records": 448277
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2025.csv",
-     "records": 288852
-    },
-    {
-     "name": "ADA_atoDeclaratorio_2026.csv",
-     "records": 103485
-    }
-   ]
+   "archive_members": "ADA_atoDeclaratorio_*.csv"
   }
  }
 }

@@ -1,7 +1,7 @@
 {
- "run_id": "47032730320",
+ "run_id": "48370930507",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/48370930507",
  "id": "main-judgment-before-infraction",
  "rule_version": "0.3.0",
  "origin": "expert",
@@ -28,15 +28,15 @@
   }
  ],
  "status": "not_evaluated",
- "reason_code": "decode_error",
- "reason": "julgamentos_auto_infracao_realizado_ambito_ibama_csv.zip: bytes inválidos para utf-8 perto do registro 1 (invalid start byte)",
+ "reason_code": "source_portal_unreachable",
+ "reason": "fonte \"ibama_julgamentos\" (dadosabertos.ibama.gov.br › julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama › Volume de Julgamento de Auto de Infração): portal não respondeu: HTTPError: HTTP 502",
  "sources": {
   "ibama_julgamentos": {
    "resource": "dadosabertos.ibama.gov.br › julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama › Volume de Julgamento de Auto de Infração",
-   "fetch_status": "ok",
-   "sha256": "fa40b8bdc0130db70b32e009cb15b14abcd7174bf0b84e60c1f7861b113904dd",
-   "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/JULGAMENTOS_AUTO_INFRACAO_REALIZADO_AMBITO_IBAMA/julgamentos_auto_infracao_realizado_ambito_ibama_csv.zip",
-   "file": "julgamentos_auto_infracao_realizado_ambito_ibama_csv.zip",
+   "fetch_status": "portal_unreachable",
+   "sha256": null,
+   "url": null,
+   "file": null,
    "files": null,
    "archive_members": null
   }

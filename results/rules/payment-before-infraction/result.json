@@ -1,7 +1,7 @@
 {
- "run_id": "47032730320",
+ "run_id": "48370930507",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/48370930507",
  "id": "payment-before-infraction",
  "rule_version": "0.2.0",
  "origin": "expert",
@@ -28,12 +28,12 @@
   }
  ],
  "status": "not_evaluated",
- "reason_code": "source_resource_not_found",
- "reason": "fonte \"ibama_arrecadacao\" (dadosabertos.ibama.gov.br › arrecadacao-de-multas-ambientais-bens-tutelados › Arrecadação de Multas por Bens Tutelados): 0 recursos com nome 'Arrecadação de Multas por Bens Tutelados' e formato CSV; disponíveis: ['Arrecadação de multas ambientais por bens (CSV)', 'Arrecadação de multas ambientais por bens (JSON)', 'Arrecadação de multas ambientais por bens  (XML)', 'Metadados - Arrecadação de Multas Ambientais por Bens (CSV)']",
+ "reason_code": "source_portal_unreachable",
+ "reason": "fonte \"ibama_arrecadacao\" (dadosabertos.ibama.gov.br › arrecadacao-de-multas-ambientais-bens-tutelados › Arrecadação de Multas por Bens Tutelados): portal não respondeu: HTTPError: HTTP 502",
  "sources": {
   "ibama_arrecadacao": {
    "resource": "dadosabertos.ibama.gov.br › arrecadacao-de-multas-ambientais-bens-tutelados › Arrecadação de Multas por Bens Tutelados",
-   "fetch_status": "resource_not_found",
+   "fetch_status": "portal_unreachable",
    "sha256": null,
    "url": null,
    "file": null,

@@ -1,7 +1,7 @@
 {
- "run_id": "47032730320",
+ "run_id": "48370930507",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/48370930507",
  "id": "seizure-coordinates-missing-or-zero",
  "rule_version": "0.2.0",
  "origin": "expert",
@@ -28,15 +28,15 @@
   }
  ],
  "status": "not_evaluated",
- "reason_code": "archive_invalid",
- "reason": "termo_de_apreensao.csv: o recurso não é um zip válido",
+ "reason_code": "source_portal_unreachable",
+ "reason": "fonte \"ibama_apreensao\" (dadosabertos.ibama.gov.br › fiscalizacao-termo-de-apreensao › Termo de apreensão): portal não respondeu: HTTPError: HTTP 502",
  "sources": {
   "ibama_apreensao": {
    "resource": "dadosabertos.ibama.gov.br › fiscalizacao-termo-de-apreensao › Termo de apreensão",
-   "fetch_status": "ok",
-   "sha256": "f92db55212b73e4be92a3e9777f3d7b3415a77bb0f029da9ea7404b11c96a8ec",
-   "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/FISCALIZACAO/TERMO_APREENSAO/termo_de_apreensao.csv",
-   "file": "termo_de_apreensao.csv",
+   "fetch_status": "portal_unreachable",
+   "sha256": null,
+   "url": null,
+   "file": null,
    "files": null,
    "archive_members": "apreensao.csv"
   }

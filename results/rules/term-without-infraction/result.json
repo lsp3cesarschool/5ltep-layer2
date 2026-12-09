@@ -1,7 +1,7 @@
 {
- "run_id": "47032730320",
+ "run_id": "48370930507",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/48370930507",
  "id": "term-without-infraction",
  "rule_version": "0.2.0",
  "origin": "cross_reference",
@@ -32,24 +32,24 @@
   }
  ],
  "status": "not_evaluated",
- "reason_code": "archive_invalid",
- "reason": "termo_de_apreensao.csv: o recurso não é um zip válido",
+ "reason_code": "source_portal_unreachable",
+ "reason": "fonte \"ibama_apreensao\" (dadosabertos.ibama.gov.br › fiscalizacao-termo-de-apreensao › Termo de apreensão): portal não respondeu: HTTPError: HTTP 502",
  "sources": {
   "ibama_apreensao": {
    "resource": "dadosabertos.ibama.gov.br › fiscalizacao-termo-de-apreensao › Termo de apreensão",
-   "fetch_status": "ok",
-   "sha256": "f92db55212b73e4be92a3e9777f3d7b3415a77bb0f029da9ea7404b11c96a8ec",
-   "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/FISCALIZACAO/TERMO_APREENSAO/termo_de_apreensao.csv",
-   "file": "termo_de_apreensao.csv",
+   "fetch_status": "portal_unreachable",
+   "sha256": null,
+   "url": null,
+   "file": null,
    "files": null,
    "archive_members": "apreensao.csv"
   },
   "ibama_autos": {
    "resource": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração",
-   "fetch_status": "ok",
-   "sha256": "5ac4426f693445211abdf93d6c2e7236f9af150ee20663ff4bd912092c31df48",
-   "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/auto_infracao/auto_infracao_csv.zip",
-   "file": "auto_infracao_csv.zip",
+   "fetch_status": "portal_unreachable",
+   "sha256": null,
+   "url": null,
+   "file": null,
    "files": null,
    "archive_members": "auto_infracao_*.csv"
   }

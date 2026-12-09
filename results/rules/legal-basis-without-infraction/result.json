@@ -1,7 +1,7 @@
 {
- "run_id": "47032730320",
+ "run_id": "48370930507",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/48370930507",
  "id": "legal-basis-without-infraction",
  "rule_version": "0.1.0",
  "origin": "cross_reference",
@@ -33,12 +33,12 @@
   }
  ],
  "status": "not_evaluated",
- "reason_code": "source_resource_not_found",
- "reason": "fonte \"ibama_filhos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - enquadramento legal): 0 recursos com nome 'Autos de infração - enquadramento legal' e formato CSV; disponíveis: ['Autos de infração (CSV)', 'Autos de infração (XML)', 'Autos de infração (JSON)', 'Metadados - Auto de infração (CSV)', 'Enquadramento legal (CSV)', 'Enquadramento legal (XML)', 'Enquadramento legal (JSON)', 'Metadados - Enquadramento legal (CSV)', 'Enquadramento Sabiá/AIe Mob (CSV)', 'Enquadramento Sabiá/AIe Mob (XML)', 'Enquadramento Sabiá/AIe Mob (JSON)', 'Metadados - Enquadramento Sabiá AIe Mob (CSV)', 'Enquadramento Complementar (CSV)', 'Enquadramento Complementar (XML)', 'Enquadramento Complementar",
+ "reason_code": "source_portal_unreachable",
+ "reason": "fonte \"ibama_filhos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - enquadramento legal): portal não respondeu: HTTPError: HTTP 502",
  "sources": {
   "ibama_filhos": {
    "resource": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - enquadramento legal",
-   "fetch_status": "resource_not_found",
+   "fetch_status": "portal_unreachable",
    "sha256": null,
    "url": null,
    "file": null,
@@ -47,10 +47,10 @@
   },
   "ibama_autos": {
    "resource": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração",
-   "fetch_status": "ok",
-   "sha256": "5ac4426f693445211abdf93d6c2e7236f9af150ee20663ff4bd912092c31df48",
-   "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/auto_infracao/auto_infracao_csv.zip",
-   "file": "auto_infracao_csv.zip",
+   "fetch_status": "portal_unreachable",
+   "sha256": null,
+   "url": null,
+   "file": null,
    "files": null,
    "archive_members": "auto_infracao_*.csv"
   }

@@ -1,7 +1,7 @@
 {
- "run_id": "47032730320",
+ "run_id": "48370930507",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/47032730320",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/48370930507",
  "id": "stock-balance",
  "rule_version": "0.2.0",
  "origin": "expert",
@@ -27,45 +27,18 @@
    "label": "dadosabertos.ibama.gov.br › sisfauna-plantel-exato › Sisfauna - Plantel Exato"
   }
  ],
- "status": "evaluated",
- "reason_code": null,
- "reason": null,
- "evaluated_at": "2026-12-03T04:08:05+00:00",
- "total": 173747,
- "counts": {
-  "match": 173747,
-  "mismatch": 0,
-  "key_not_found": 0,
-  "missing_value": 0,
-  "invalid_value": 0,
-  "ambiguous_key": 0,
-  "out_of_scope": 0
- },
- "signals": 0,
- "signals_by_outcome": {
-  "mismatch": 0,
-  "key_not_found": 0,
-  "missing_value": 0,
-  "invalid_value": 0,
-  "ambiguous_key": 0
- },
- "list": "rules/stock-balance.json",
+ "status": "not_evaluated",
+ "reason_code": "source_portal_unreachable",
+ "reason": "fonte \"ibama_plantel\" (dadosabertos.ibama.gov.br › sisfauna-plantel-exato › Sisfauna - Plantel Exato): portal não respondeu: HTTPError: HTTP 502",
  "sources": {
   "ibama_plantel": {
    "resource": "dadosabertos.ibama.gov.br › sisfauna-plantel-exato › Sisfauna - Plantel Exato",
-   "fetch_status": "ok",
-   "sha256": "26250d38da458413546d7f981ebc115f80c0d278aa5edef3304f372ff075ab8e",
-   "url": "https://dadosabertos.ibama.gov.br/dados/RAPP/sisfaunaPlantelExato/relatorio.csv",
-   "file": "relatorio.csv",
+   "fetch_status": "portal_unreachable",
+   "sha256": null,
+   "url": null,
+   "file": null,
    "files": null,
-   "archive_members": null,
-   "records": 173747,
-   "members": [
-    {
-     "name": "relatorio.csv",
-     "records": 173747
-    }
-   ]
+   "archive_members": null
   }
  }
 }

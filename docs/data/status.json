@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
  "label": "Layer 2",
- "color": "orange",
- "message": "25/35 rules · 16/20 sources ok · 1010973 signals"
+ "color": "red",
+ "message": "0/35 rules · 4/20 sources ok · 0 signals"
 }
