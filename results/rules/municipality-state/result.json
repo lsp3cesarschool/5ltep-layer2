@@ -1,7 +1,7 @@
 {
- "run_id": "48370930507",
+ "run_id": "49833928464",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/48370930507",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/49833928464",
  "id": "municipality-state",
  "rule_version": "0.4.0",
  "origin": "cross_reference",
@@ -34,7 +34,7 @@
  ],
  "status": "not_evaluated",
  "reason_code": "source_portal_unreachable",
- "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: HTTPError: HTTP 502",
+ "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.",
  "sources": {
   "ibama_autos": {
    "resource": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração",
@@ -48,7 +48,7 @@
   "tse_municipios": {
    "resource": "dadosabertos.tse.jus.br › codigos-oficiais-de-uf-e-municipios-segundo-o-tse-e-o-ibge › Códigos oficiais de UF e municípios segundo o TSE e o IBGE",
    "fetch_status": "ok",
-   "sha256": "a63c7b0619f0f8fdb2efa8fa7c8f5710a63c7c89aad646d97da140d8a974f105",
+   "sha256": "3231aa42d1db9358749668c3dde16ef7a2c377be9d3bbe0f95bbe57ba083c930",
    "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/municipio_tse_ibge/municipio_tse_ibge.zip",
    "file": "municipio_tse_ibge.zip",
    "files": null,

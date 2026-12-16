@@ -1,7 +1,7 @@
 {
- "run_id": "48370930507",
+ "run_id": "49833928464",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/48370930507",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/49833928464",
  "id": "appeal-before-main-judgment",
  "rule_version": "0.3.0",
  "origin": "expert",
@@ -30,7 +30,7 @@
  ],
  "status": "not_evaluated",
  "reason_code": "source_portal_unreachable",
- "reason": "fonte \"ibama_julgamentos\" (dadosabertos.ibama.gov.br › julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama › Volume de Julgamento de Auto de Infração): portal não respondeu: HTTPError: HTTP 502",
+ "reason": "fonte \"ibama_julgamentos\" (dadosabertos.ibama.gov.br › julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama › Volume de Julgamento de Auto de Infração): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed ",
  "sources": {
   "ibama_julgamentos": {
    "resource": "dadosabertos.ibama.gov.br › julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama › Volume de Julgamento de Auto de Infração",

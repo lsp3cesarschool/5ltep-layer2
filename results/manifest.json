@@ -1,11 +1,11 @@
 {
- "run_id": "48370930507",
+ "run_id": "49833928464",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/48370930507",
- "started_at": "2026-12-09T18:12:27+00:00",
- "finished_at": "2026-12-09T18:20:46+00:00",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/49833928464",
+ "started_at": "2026-12-16T15:32:28+00:00",
+ "finished_at": "2026-12-16T15:40:40+00:00",
  "engine": {
-  "commit": "2cc3c2fb16493ef1cd8596d2377f549db26ed9cd",
+  "commit": "097d5e3177c5ee497b1d858e5225a7c17dba341a",
   "uncommitted_changes": false,
   "python": "3.12.16",
   "duckdb": "2.0.1"
@@ -20,9 +20,9 @@
   },
   "secondary": {
    "resources": 4,
-   "bytes": 1093127,
-   "seconds": 3.44,
-   "mb_per_s": 0.318
+   "bytes": 1092080,
+   "seconds": 2.06,
+   "mb_per_s": 0.53
   }
  },
  "rules": [
@@ -387,8 +387,8 @@
    "status": "ok",
    "resource_id": "a200c70b-e025-4a9a-be1b-ec7275d7921f",
    "metadata_modified": null,
-   "bytes": 729416,
-   "sha256": "9474f853b42fc26b7a6cbc5071bbbb1ed2fb5eeba32dfdfcdcffdee109a74c10"
+   "bytes": 728369,
+   "sha256": "da466ef2a64baf351d65e52b6e620ee4bc6b0c8a61f821b580f0bc33e15b1280"
   },
   {
    "label": "dadosabertos.tse.jus.br › codigos-oficiais-de-uf-e-municipios-segundo-o-tse-e-o-ibge › Códigos oficiais de UF e municípios segundo o TSE e o IBGE",
@@ -396,7 +396,7 @@
    "resource_id": "c6c767d7-f341-4256-8dff-010683a9c796",
    "metadata_modified": "2025-06-24T18:07:38.590296",
    "bytes": 139069,
-   "sha256": "a63c7b0619f0f8fdb2efa8fa7c8f5710a63c7c89aad646d97da140d8a974f105"
+   "sha256": "3231aa42d1db9358749668c3dde16ef7a2c377be9d3bbe0f95bbe57ba083c930"
   }
  ]
 }

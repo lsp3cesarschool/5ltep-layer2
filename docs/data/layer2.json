@@ -1,10 +1,10 @@
 {
  "layer": 2,
- "run_id": "48370930507",
+ "run_id": "49833928464",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/48370930507",
- "generated_at": "2026-12-09T18:20:46+00:00",
- "started_at": "2026-12-09T18:12:27+00:00",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/49833928464",
+ "generated_at": "2026-12-16T15:40:40+00:00",
+ "started_at": "2026-12-16T15:32:28+00:00",
  "totals": {
   "rules": 35,
   "evaluated": 0,
@@ -59,7 +59,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_siscites\" (dadosabertos.ibama.gov.br › siscites-licencas-de-fauna-e-flora-emitidas › Siscites): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_siscites\" (dadosabertos.ibama.gov.br › siscites-licencas-de-fauna-e-flora-emitidas › Siscites): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=siscites-licencas-de-fauna-e-flora-emitidas (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dados"
   },
   {
    "id": "wild-commercial-threatened-species",
@@ -104,7 +104,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_siscites\" (dadosabertos.ibama.gov.br › siscites-licencas-de-fauna-e-flora-emitidas › Siscites): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_siscites\" (dadosabertos.ibama.gov.br › siscites-licencas-de-fauna-e-flora-emitidas › Siscites): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=siscites-licencas-de-fauna-e-flora-emitidas (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dados"
   },
   {
    "id": "embargo-date-implausible",
@@ -148,7 +148,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_embargo\" (dadosabertos.ibama.gov.br › fiscalizacao-termo-de-embargo › Termos de embargo): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_embargo\" (dadosabertos.ibama.gov.br › fiscalizacao-termo-de-embargo › Termos de embargo): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-termo-de-embargo (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
   },
   {
    "id": "lifted-before-embargo",
@@ -188,7 +188,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_embargo\" (dadosabertos.ibama.gov.br › fiscalizacao-termo-de-embargo › Termos de embargo): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_embargo\" (dadosabertos.ibama.gov.br › fiscalizacao-termo-de-embargo › Termos de embargo): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-termo-de-embargo (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
   },
   {
    "id": "stock-balance",
@@ -228,7 +228,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_plantel\" (dadosabertos.ibama.gov.br › sisfauna-plantel-exato › Sisfauna - Plantel Exato): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_plantel\" (dadosabertos.ibama.gov.br › sisfauna-plantel-exato › Sisfauna - Plantel Exato): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=sisfauna-plantel-exato (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.gov.br'"
   },
   {
    "id": "incident-milestones-order",
@@ -269,7 +269,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_roi\" (dadosabertos.ibama.gov.br › sisfogo-roi › ROI formato csv): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_roi\" (dadosabertos.ibama.gov.br › sisfogo-roi › ROI formato csv): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=sisfogo-roi (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.gov.br' ([Errno -5"
   },
   {
    "id": "exploration-outside-validity",
@@ -309,7 +309,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_if100\" (dadosabertos.ibama.gov.br › volumes-explorados-if-100 › Volumes Explorados - IF 100%): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_if100\" (dadosabertos.ibama.gov.br › volumes-explorados-if-100 › Volumes Explorados - IF 100%): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=volumes-explorados-if-100 (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.gov."
   },
   {
    "id": "pmfs-intensity-manual-over-10",
@@ -350,7 +350,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_pmfs\" (dadosabertos.ibama.gov.br › sinaflor-pmfs-amazonia-legal › PMFS Amazônia Legal): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_pmfs\" (dadosabertos.ibama.gov.br › sinaflor-pmfs-amazonia-legal › PMFS Amazônia Legal): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=sinaflor-pmfs-amazonia-legal (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.g"
   },
   {
    "id": "pmfs-intensity-mechanized-over-30",
@@ -391,7 +391,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_pmfs\" (dadosabertos.ibama.gov.br › sinaflor-pmfs-amazonia-legal › PMFS Amazônia Legal): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_pmfs\" (dadosabertos.ibama.gov.br › sinaflor-pmfs-amazonia-legal › PMFS Amazônia Legal): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=sinaflor-pmfs-amazonia-legal (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.g"
   },
   {
    "id": "species-not-in-commercial-timber-list",
@@ -436,7 +436,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_if100\" (dadosabertos.ibama.gov.br › volumes-explorados-if-100 › Volumes Explorados - IF 100%): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_if100\" (dadosabertos.ibama.gov.br › volumes-explorados-if-100 › Volumes Explorados - IF 100%): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=volumes-explorados-if-100 (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.gov."
   },
   {
    "id": "act-end-before-start",
@@ -476,7 +476,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
   },
   {
    "id": "biomes-without-infraction",
@@ -521,7 +521,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_filhos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - biomas): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_filhos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - biomas): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
   },
   {
    "id": "embargo-link-without-term",
@@ -565,7 +565,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
   },
   {
    "id": "fact-after-issue",
@@ -606,7 +606,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
   },
   {
    "id": "fine-outside-legal-limits",
@@ -648,7 +648,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
   },
   {
    "id": "infraction-coordinates-missing-or-zero",
@@ -693,7 +693,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
   },
   {
    "id": "issued-over-five-years-after-fact",
@@ -736,7 +736,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
   },
   {
    "id": "legal-basis-without-infraction",
@@ -781,7 +781,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_filhos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - enquadramento legal): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_filhos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - enquadramento legal): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
   },
   {
    "id": "notice-before-issue",
@@ -821,7 +821,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
   },
   {
    "id": "notice-date-implausible",
@@ -861,7 +861,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
   },
   {
    "id": "seizure-link-without-term",
@@ -906,7 +906,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
   },
   {
    "id": "species-without-infraction",
@@ -951,7 +951,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_filhos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - espécimes): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_filhos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - espécimes): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
   },
   {
    "id": "declared-areas-above-property",
@@ -991,7 +991,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_ada\" (dadosabertos.ibama.gov.br › ato-declaratorio-ambiental-ada › Ato Declaratório Ambiental (ADA)): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_ada\" (dadosabertos.ibama.gov.br › ato-declaratorio-ambiental-ada › Ato Declaratório Ambiental (ADA)): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=ato-declaratorio-ambiental-ada (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama"
   },
   {
    "id": "expiry-before-issue",
@@ -1031,7 +1031,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_licencas\" (dadosabertos.ibama.gov.br › licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama › Licenças ambientais de atividades e ...): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_licencas\" (dadosabertos.ibama.gov.br › licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama › Licenças ambientais de atividades e ...): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port"
   },
   {
    "id": "installation-licence-over-six-years",
@@ -1073,7 +1073,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_licencas\" (dadosabertos.ibama.gov.br › licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama › Licenças ambientais de atividades e ...): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_licencas\" (dadosabertos.ibama.gov.br › licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama › Licenças ambientais de atividades e ...): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port"
   },
   {
    "id": "operation-licence-over-ten-years",
@@ -1115,7 +1115,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_licencas\" (dadosabertos.ibama.gov.br › licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama › Licenças ambientais de atividades e ...): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_licencas\" (dadosabertos.ibama.gov.br › licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama › Licenças ambientais de atividades e ...): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port"
   },
   {
    "id": "preliminary-licence-over-five-years",
@@ -1157,7 +1157,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_licencas\" (dadosabertos.ibama.gov.br › licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama › Licenças ambientais de atividades e ...): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_licencas\" (dadosabertos.ibama.gov.br › licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama › Licenças ambientais de atividades e ...): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port"
   },
   {
    "id": "appeal-before-main-judgment",
@@ -1198,7 +1198,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_julgamentos\" (dadosabertos.ibama.gov.br › julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama › Volume de Julgamento de Auto de Infração): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_julgamentos\" (dadosabertos.ibama.gov.br › julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama › Volume de Julgamento de Auto de Infração): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed "
   },
   {
    "id": "main-judgment-before-infraction",
@@ -1238,7 +1238,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_julgamentos\" (dadosabertos.ibama.gov.br › julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama › Volume de Julgamento de Auto de Infração): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_julgamentos\" (dadosabertos.ibama.gov.br › julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama › Volume de Julgamento de Auto de Infração): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed "
   },
   {
    "id": "paid-ten-times-original",
@@ -1279,7 +1279,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_arrecadacao\" (dadosabertos.ibama.gov.br › arrecadacao-de-multas-ambientais-bens-tutelados › Arrecadação de Multas por Bens Tutelados): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_arrecadacao\" (dadosabertos.ibama.gov.br › arrecadacao-de-multas-ambientais-bens-tutelados › Arrecadação de Multas por Bens Tutelados): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=arrecadacao-de-multas-ambientais-bens-tutelados (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'd"
   },
   {
    "id": "payment-before-infraction",
@@ -1319,7 +1319,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_arrecadacao\" (dadosabertos.ibama.gov.br › arrecadacao-de-multas-ambientais-bens-tutelados › Arrecadação de Multas por Bens Tutelados): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_arrecadacao\" (dadosabertos.ibama.gov.br › arrecadacao-de-multas-ambientais-bens-tutelados › Arrecadação de Multas por Bens Tutelados): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=arrecadacao-de-multas-ambientais-bens-tutelados (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'd"
   },
   {
    "id": "ingredient-without-registered-technical-product",
@@ -1364,7 +1364,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_comercializacao\" (dadosabertos.ibama.gov.br › relatorios-de-comercializacao-de-agrotoxicos › Dados - CSV): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_comercializacao\" (dadosabertos.ibama.gov.br › relatorios-de-comercializacao-de-agrotoxicos › Dados - CSV): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=relatorios-de-comercializacao-de-agrotoxicos (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dado"
   },
   {
    "id": "seizure-coordinates-missing-or-zero",
@@ -1404,7 +1404,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_apreensao\" (dadosabertos.ibama.gov.br › fiscalizacao-termo-de-apreensao › Termo de apreensão): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_apreensao\" (dadosabertos.ibama.gov.br › fiscalizacao-termo-de-apreensao › Termo de apreensão): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-termo-de-apreensao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibam"
   },
   {
    "id": "term-without-infraction",
@@ -1448,7 +1448,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_apreensao\" (dadosabertos.ibama.gov.br › fiscalizacao-termo-de-apreensao › Termo de apreensão): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_apreensao\" (dadosabertos.ibama.gov.br › fiscalizacao-termo-de-apreensao › Termo de apreensão): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-termo-de-apreensao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibam"
   },
   {
    "id": "municipality-state",
@@ -1493,7 +1493,7 @@
    ],
    "status": "not_evaluated",
    "reason_code": "source_portal_unreachable",
-   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: HTTPError: HTTP 502"
+   "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
   }
  ],
  "sources": [
@@ -1505,14 +1505,14 @@
    "label": "dadosabertos.ibama.gov.br › siscites-licencas-de-fauna-e-flora-emitidas › Siscites",
    "role": "primary",
    "status": "portal_unreachable",
-   "reason": "portal não respondeu: HTTPError: HTTP 502",
+   "reason": "portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=siscites-licencas-de-fauna-e-flora-emitidas (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dados",
    "used_by": [
     "appendix-i-wild-commercial",
     "wild-commercial-threatened-species"
    ],
    "package_show": {
-    "seconds": 30.88,
-    "error": "HTTPError: HTTP 502"
+    "seconds": 30.68,
+    "error": "sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=siscites-licencas-de-fauna-e-flora-emitidas (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dados"
    },
    "dataset": {},
    "resource": {},
@@ -1533,7 +1533,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.91
+    "seconds": 0.82
    },
    "dataset": {
     "title": "Espécies Ameaçadas",
@@ -1559,8 +1559,8 @@
     "served_by": "dados.mma.gov.br",
     "bytes": 172311,
     "sha256": "d05dda8ece1f7d62aabfa1326c4808d5b1738bf2e7d20e3cdf74b6cab1cd14ad",
-    "seconds": 0.73,
-    "mb_per_s": 0.236
+    "seconds": 0.82,
+    "mb_per_s": 0.211
    },
    "files": [
     {
@@ -1580,15 +1580,15 @@
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-termo-de-embargo › Termos de embargo",
    "role": "primary",
    "status": "portal_unreachable",
-   "reason": "portal não respondeu: HTTPError: HTTP 502",
+   "reason": "portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-termo-de-embargo (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.",
    "used_by": [
     "embargo-date-implausible",
     "embargo-link-without-term",
     "lifted-before-embargo"
    ],
    "package_show": {
-    "seconds": 30.64,
-    "error": "HTTPError: HTTP 502"
+    "seconds": 30.31,
+    "error": "sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-termo-de-embargo (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
    },
    "dataset": {},
    "resource": {},
@@ -1603,13 +1603,13 @@
    "label": "dadosabertos.ibama.gov.br › sisfauna-plantel-exato › Sisfauna - Plantel Exato",
    "role": "primary",
    "status": "portal_unreachable",
-   "reason": "portal não respondeu: HTTPError: HTTP 502",
+   "reason": "portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=sisfauna-plantel-exato (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.gov.br'",
    "used_by": [
     "stock-balance"
    ],
    "package_show": {
-    "seconds": 30.77,
-    "error": "HTTPError: HTTP 502"
+    "seconds": 30.62,
+    "error": "sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=sisfauna-plantel-exato (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.gov.br'"
    },
    "dataset": {},
    "resource": {},
@@ -1624,13 +1624,13 @@
    "label": "dadosabertos.ibama.gov.br › sisfogo-roi › ROI formato csv",
    "role": "primary",
    "status": "portal_unreachable",
-   "reason": "portal não respondeu: HTTPError: HTTP 502",
+   "reason": "portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=sisfogo-roi (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.gov.br' ([Errno -5",
    "used_by": [
     "incident-milestones-order"
    ],
    "package_show": {
-    "seconds": 31.11,
-    "error": "HTTPError: HTTP 502"
+    "seconds": 30.44,
+    "error": "sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=sisfogo-roi (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.gov.br' ([Errno -5"
    },
    "dataset": {},
    "resource": {},
@@ -1645,14 +1645,14 @@
    "label": "dadosabertos.ibama.gov.br › volumes-explorados-if-100 › Volumes Explorados - IF 100%",
    "role": "primary",
    "status": "portal_unreachable",
-   "reason": "portal não respondeu: HTTPError: HTTP 502",
+   "reason": "portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=volumes-explorados-if-100 (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.gov.",
    "used_by": [
     "exploration-outside-validity",
     "species-not-in-commercial-timber-list"
    ],
    "package_show": {
-    "seconds": 30.64,
-    "error": "HTTPError: HTTP 502"
+    "seconds": 30.75,
+    "error": "sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=volumes-explorados-if-100 (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.gov."
    },
    "dataset": {},
    "resource": {},
@@ -1667,14 +1667,14 @@
    "label": "dadosabertos.ibama.gov.br › sinaflor-pmfs-amazonia-legal › PMFS Amazônia Legal",
    "role": "primary",
    "status": "portal_unreachable",
-   "reason": "portal não respondeu: HTTPError: HTTP 502",
+   "reason": "portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=sinaflor-pmfs-amazonia-legal (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.g",
    "used_by": [
     "pmfs-intensity-manual-over-10",
     "pmfs-intensity-mechanized-over-30"
    ],
    "package_show": {
-    "seconds": 30.63,
-    "error": "HTTPError: HTTP 502"
+    "seconds": 30.03,
+    "error": "sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=sinaflor-pmfs-amazonia-legal (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.g"
    },
    "dataset": {},
    "resource": {},
@@ -1695,7 +1695,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.74
+    "seconds": 0.69
    },
    "dataset": {
     "title": "Espécies florestais madeireiras comerciais",
@@ -1721,8 +1721,8 @@
     "served_by": "dados.florestal.gov.br",
     "bytes": 52331,
     "sha256": "5ff3e04290644e5b739a354d1e452ca8c78a9ecb9a6b0e7c10df30f07d36f64d",
-    "seconds": 0.53,
-    "mb_per_s": 0.098
+    "seconds": 0.35,
+    "mb_per_s": 0.149
    },
    "files": [
     {
@@ -1742,7 +1742,7 @@
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração",
    "role": "primary",
    "status": "portal_unreachable",
-   "reason": "portal não respondeu: HTTPError: HTTP 502",
+   "reason": "portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.",
    "used_by": [
     "act-end-before-start",
     "biomes-without-infraction",
@@ -1760,8 +1760,8 @@
     "term-without-infraction"
    ],
    "package_show": {
-    "seconds": 30.61,
-    "error": "HTTPError: HTTP 502"
+    "seconds": 30.3,
+    "error": "sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
    },
    "dataset": {},
    "resource": {},
@@ -1776,13 +1776,13 @@
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - biomas",
    "role": "primary",
    "status": "portal_unreachable",
-   "reason": "portal não respondeu: HTTPError: HTTP 502",
+   "reason": "portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.",
    "used_by": [
     "biomes-without-infraction"
    ],
    "package_show": {
-    "seconds": 30.65,
-    "error": "HTTPError: HTTP 502"
+    "seconds": 30.43,
+    "error": "sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
    },
    "dataset": {},
    "resource": {},
@@ -1797,13 +1797,13 @@
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - enquadramento legal",
    "role": "primary",
    "status": "portal_unreachable",
-   "reason": "portal não respondeu: HTTPError: HTTP 502",
+   "reason": "portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.",
    "used_by": [
     "legal-basis-without-infraction"
    ],
    "package_show": {
-    "seconds": 30.95,
-    "error": "HTTPError: HTTP 502"
+    "seconds": 30.56,
+    "error": "sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
    },
    "dataset": {},
    "resource": {},
@@ -1818,15 +1818,15 @@
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-termo-de-apreensao › Termo de apreensão",
    "role": "primary",
    "status": "portal_unreachable",
-   "reason": "portal não respondeu: HTTPError: HTTP 502",
+   "reason": "portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-termo-de-apreensao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibam",
    "used_by": [
     "seizure-coordinates-missing-or-zero",
     "seizure-link-without-term",
     "term-without-infraction"
    ],
    "package_show": {
-    "seconds": 30.9,
-    "error": "HTTPError: HTTP 502"
+    "seconds": 30.33,
+    "error": "sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-termo-de-apreensao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibam"
    },
    "dataset": {},
    "resource": {},
@@ -1841,13 +1841,13 @@
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - espécimes",
    "role": "primary",
    "status": "portal_unreachable",
-   "reason": "portal não respondeu: HTTPError: HTTP 502",
+   "reason": "portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.",
    "used_by": [
     "species-without-infraction"
    ],
    "package_show": {
-    "seconds": 30.75,
-    "error": "HTTPError: HTTP 502"
+    "seconds": 30.29,
+    "error": "sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama."
    },
    "dataset": {},
    "resource": {},
@@ -1862,13 +1862,13 @@
    "label": "dadosabertos.ibama.gov.br › ato-declaratorio-ambiental-ada › Ato Declaratório Ambiental (ADA)",
    "role": "primary",
    "status": "portal_unreachable",
-   "reason": "portal não respondeu: HTTPError: HTTP 502",
+   "reason": "portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=ato-declaratorio-ambiental-ada (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama",
    "used_by": [
     "declared-areas-above-property"
    ],
    "package_show": {
-    "seconds": 31.13,
-    "error": "HTTPError: HTTP 502"
+    "seconds": 30.57,
+    "error": "sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=ato-declaratorio-ambiental-ada (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama"
    },
    "dataset": {},
    "resource": {},
@@ -1883,7 +1883,7 @@
    "label": "dadosabertos.ibama.gov.br › licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama › Licenças ambientais de atividades e ...",
    "role": "primary",
    "status": "portal_unreachable",
-   "reason": "portal não respondeu: HTTPError: HTTP 502",
+   "reason": "portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port",
    "used_by": [
     "expiry-before-issue",
     "installation-licence-over-six-years",
@@ -1891,8 +1891,8 @@
     "preliminary-licence-over-five-years"
    ],
    "package_show": {
-    "seconds": 30.59,
-    "error": "HTTPError: HTTP 502"
+    "seconds": 30.04,
+    "error": "sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port"
    },
    "dataset": {},
    "resource": {},
@@ -1907,14 +1907,14 @@
    "label": "dadosabertos.ibama.gov.br › julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama › Volume de Julgamento de Auto de Infração",
    "role": "primary",
    "status": "portal_unreachable",
-   "reason": "portal não respondeu: HTTPError: HTTP 502",
+   "reason": "portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed ",
    "used_by": [
     "appeal-before-main-judgment",
     "main-judgment-before-infraction"
    ],
    "package_show": {
-    "seconds": 30.61,
-    "error": "HTTPError: HTTP 502"
+    "seconds": 30.17,
+    "error": "sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed "
    },
    "dataset": {},
    "resource": {},
@@ -1929,14 +1929,14 @@
    "label": "dadosabertos.ibama.gov.br › arrecadacao-de-multas-ambientais-bens-tutelados › Arrecadação de Multas por Bens Tutelados",
    "role": "primary",
    "status": "portal_unreachable",
-   "reason": "portal não respondeu: HTTPError: HTTP 502",
+   "reason": "portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=arrecadacao-de-multas-ambientais-bens-tutelados (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'd",
    "used_by": [
     "paid-ten-times-original",
     "payment-before-infraction"
    ],
    "package_show": {
-    "seconds": 30.78,
-    "error": "HTTPError: HTTP 502"
+    "seconds": 30.32,
+    "error": "sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=arrecadacao-de-multas-ambientais-bens-tutelados (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'd"
    },
    "dataset": {},
    "resource": {},
@@ -1951,13 +1951,13 @@
    "label": "dadosabertos.ibama.gov.br › relatorios-de-comercializacao-de-agrotoxicos › Dados - CSV",
    "role": "primary",
    "status": "portal_unreachable",
-   "reason": "portal não respondeu: HTTPError: HTTP 502",
+   "reason": "portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=relatorios-de-comercializacao-de-agrotoxicos (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dado",
    "used_by": [
     "ingredient-without-registered-technical-product"
    ],
    "package_show": {
-    "seconds": 30.6,
-    "error": "HTTPError: HTTP 502"
+    "seconds": 30.66,
+    "error": "sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=relatorios-de-comercializacao-de-agrotoxicos (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dado"
    },
    "dataset": {},
    "resource": {},
@@ -1978,7 +1978,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.9
+    "seconds": 0.71
    },
    "dataset": {
     "title": "Sistema de Agrotóxicos Fitossanitários - Agrofit",
@@ -1986,34 +1986,34 @@
     "license": "Creative Commons Attribution",
     "license_id": "cc-by",
     "license_url": "http://www.opendefinition.org/licenses/cc-by",
-    "metadata_modified": "2026-12-09T12:30:46.957024"
+    "metadata_modified": "2026-12-16T12:30:12.853552"
    },
    "resource": {
     "id": "a200c70b-e025-4a9a-be1b-ec7275d7921f",
     "url": "https://dados.agricultura.gov.br/dataset/6c913699-e82e-4da3-a0a1-fb6c431e367f/resource/a200c70b-e025-4a9a-be1b-ec7275d7921f/download/agrofitprodutostecnicos.csv",
     "name": "Produto Técnico",
     "metadata_modified": null,
-    "last_modified": "2026-12-09T12:30:46.944681",
+    "last_modified": "2026-12-16T12:30:12.819722",
     "size_declared": null
    },
    "download": {
     "http_status": 200,
-    "etag": "\"1796819447.04-729416\"",
-    "last_modified": "Wed, 09 Dec 2026 12:30:47 GMT",
+    "etag": "\"1797424213.09-728369\"",
+    "last_modified": "Wed, 16 Dec 2026 12:30:13 GMT",
     "content_type": "text/csv",
     "served_by": "dados.agricultura.gov.br",
-    "bytes": 729416,
-    "sha256": "9474f853b42fc26b7a6cbc5071bbbb1ed2fb5eeba32dfdfcdcffdee109a74c10",
-    "seconds": 0.76,
-    "mb_per_s": 0.965
+    "bytes": 728369,
+    "sha256": "da466ef2a64baf351d65e52b6e620ee4bc6b0c8a61f821b580f0bc33e15b1280",
+    "seconds": 0.68,
+    "mb_per_s": 1.075
    },
    "files": [
     {
      "file": "agrofitprodutostecnicos.csv",
      "url": "https://dados.agricultura.gov.br/dataset/6c913699-e82e-4da3-a0a1-fb6c431e367f/resource/a200c70b-e025-4a9a-be1b-ec7275d7921f/download/agrofitprodutostecnicos.csv",
      "resource_id": "a200c70b-e025-4a9a-be1b-ec7275d7921f",
-     "bytes": 729416,
-     "sha256": "9474f853b42fc26b7a6cbc5071bbbb1ed2fb5eeba32dfdfcdcffdee109a74c10"
+     "bytes": 728369,
+     "sha256": "da466ef2a64baf351d65e52b6e620ee4bc6b0c8a61f821b580f0bc33e15b1280"
     }
    ]
   },
@@ -2031,7 +2031,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.24
+    "seconds": 0.79
    },
    "dataset": {
     "title": "Códigos oficiais de UF e municípios segundo o TSE e o IBGE",
@@ -2051,14 +2051,14 @@
    },
    "download": {
     "http_status": 200,
-    "etag": "\"21f3d-661f5da5b6225\"",
-    "last_modified": "Sun, 06 Dec 2026 12:00:18 GMT",
+    "etag": "\"21f3d-66282ab75b491\"",
+    "last_modified": "Sun, 13 Dec 2026 12:00:22 GMT",
     "content_type": "application/zip",
     "served_by": "cdn.tse.jus.br",
     "bytes": 139069,
-    "sha256": "a63c7b0619f0f8fdb2efa8fa7c8f5710a63c7c89aad646d97da140d8a974f105",
-    "seconds": 1.42,
-    "mb_per_s": 0.098
+    "sha256": "3231aa42d1db9358749668c3dde16ef7a2c377be9d3bbe0f95bbe57ba083c930",
+    "seconds": 0.21,
+    "mb_per_s": 0.647
    },
    "files": [
     {
@@ -2066,13 +2066,13 @@
      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/municipio_tse_ibge/municipio_tse_ibge.zip",
      "resource_id": "c6c767d7-f341-4256-8dff-010683a9c796",
      "bytes": 139069,
-     "sha256": "a63c7b0619f0f8fdb2efa8fa7c8f5710a63c7c89aad646d97da140d8a974f105"
+     "sha256": "3231aa42d1db9358749668c3dde16ef7a2c377be9d3bbe0f95bbe57ba083c930"
     }
    ]
   }
  ],
  "engine": {
-  "commit": "2cc3c2fb16493ef1cd8596d2377f549db26ed9cd",
+  "commit": "097d5e3177c5ee497b1d858e5225a7c17dba341a",
   "uncommitted_changes": false,
   "python": "3.12.16",
   "duckdb": "2.0.1"
@@ -2299,16 +2299,16 @@
   },
   "secondary": {
    "resources": 4,
-   "bytes": 1093127,
-   "seconds": 3.44,
-   "mb_per_s": 0.318
+   "bytes": 1092080,
+   "seconds": 2.06,
+   "mb_per_s": 0.53
   }
  },
  "timings": {
-  "download_s": 498.49,
+  "download_s": 491.58,
   "processing_s": 0.0,
-  "bytes_processed": 1093127,
-  "outputs_s": 0.1
+  "bytes_processed": 1092080,
+  "outputs_s": 0.04
  },
  "portal": {
   "portal_url": "https://dadosabertos.ibama.gov.br",
@@ -8966,6 +8966,265 @@
     "processing_s": 0.0,
     "bytes_processed": 1093127,
     "outputs_s": 0.1
+   }
+  },
+  {
+   "run_id": "49833928464",
+   "environment": "github-actions",
+   "at": "2026-12-16T15:40:40+00:00",
+   "rules": {
+    "appendix-i-wild-commercial": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "wild-commercial-threatened-species": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "embargo-date-implausible": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "lifted-before-embargo": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "stock-balance": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "incident-milestones-order": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "exploration-outside-validity": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "pmfs-intensity-manual-over-10": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "pmfs-intensity-mechanized-over-30": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "species-not-in-commercial-timber-list": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "act-end-before-start": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "biomes-without-infraction": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "embargo-link-without-term": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "fact-after-issue": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "fine-outside-legal-limits": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "infraction-coordinates-missing-or-zero": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "issued-over-five-years-after-fact": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "legal-basis-without-infraction": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "notice-before-issue": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "notice-date-implausible": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "seizure-link-without-term": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "species-without-infraction": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "declared-areas-above-property": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "expiry-before-issue": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "installation-licence-over-six-years": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "operation-licence-over-ten-years": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "preliminary-licence-over-five-years": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "appeal-before-main-judgment": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "main-judgment-before-infraction": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "paid-ten-times-original": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "payment-before-infraction": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "ingredient-without-registered-technical-product": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "seizure-coordinates-missing-or-zero": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "term-without-infraction": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    },
+    "municipality-state": {
+     "status": "not_evaluated",
+     "reason_code": "source_portal_unreachable",
+     "total": null,
+     "counts": null
+    }
+   },
+   "sources": {
+    "dadosabertos.ibama.gov.br › siscites-licencas-de-fauna-e-flora-emitidas › Siscites": "portal_unreachable",
+    "dados.mma.gov.br › especies-ameacadas › FAUNA - Lista de Espécies Ameaçadas - 2021.csv": "ok",
+    "dadosabertos.ibama.gov.br › fiscalizacao-termo-de-embargo › Termos de embargo": "portal_unreachable",
+    "dadosabertos.ibama.gov.br › sisfauna-plantel-exato › Sisfauna - Plantel Exato": "portal_unreachable",
+    "dadosabertos.ibama.gov.br › sisfogo-roi › ROI formato csv": "portal_unreachable",
+    "dadosabertos.ibama.gov.br › volumes-explorados-if-100 › Volumes Explorados - IF 100%": "portal_unreachable",
+    "dadosabertos.ibama.gov.br › sinaflor-pmfs-amazonia-legal › PMFS Amazônia Legal": "portal_unreachable",
+    "dados.florestal.gov.br › especies-florestais-madeireiras-comerciais › Dados_abertos_especies_madeireiras_SNIF_fonte_LPF_SFB": "ok",
+    "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração": "portal_unreachable",
+    "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - biomas": "portal_unreachable",
+    "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - enquadramento legal": "portal_unreachable",
+    "dadosabertos.ibama.gov.br › fiscalizacao-termo-de-apreensao › Termo de apreensão": "portal_unreachable",
+    "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - espécimes": "portal_unreachable",
+    "dadosabertos.ibama.gov.br › ato-declaratorio-ambiental-ada › Ato Declaratório Ambiental (ADA)": "portal_unreachable",
+    "dadosabertos.ibama.gov.br › licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama › Licenças ambientais de atividades e ...": "portal_unreachable",
+    "dadosabertos.ibama.gov.br › julgamentos-de-auto-de-infracao-realizado-no-ambito-do-ibama › Volume de Julgamento de Auto de Infração": "portal_unreachable",
+    "dadosabertos.ibama.gov.br › arrecadacao-de-multas-ambientais-bens-tutelados › Arrecadação de Multas por Bens Tutelados": "portal_unreachable",
+    "dadosabertos.ibama.gov.br › relatorios-de-comercializacao-de-agrotoxicos › Dados - CSV": "portal_unreachable",
+    "dados.agricultura.gov.br › sistema-de-agrotoxicos-fitossanitarios-agrofit › Produto Técnico": "ok",
+    "dadosabertos.tse.jus.br › codigos-oficiais-de-uf-e-municipios-segundo-o-tse-e-o-ibge › Códigos oficiais de UF e municípios segundo o TSE e o IBGE": "ok"
+   },
+   "download_speed": {
+    "primary": {
+     "resources": 0,
+     "bytes": 0,
+     "seconds": 0,
+     "mb_per_s": null
+    },
+    "secondary": {
+     "resources": 4,
+     "bytes": 1092080,
+     "seconds": 2.06,
+     "mb_per_s": 0.53
+    }
+   },
+   "timings": {
+    "download_s": 491.58,
+    "processing_s": 0.0,
+    "bytes_processed": 1092080,
+    "outputs_s": 0.04
    }
   }
  ]

@@ -1,7 +1,7 @@
 {
- "run_id": "48370930507",
+ "run_id": "49833928464",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/48370930507",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/49833928464",
  "id": "ingredient-without-registered-technical-product",
  "rule_version": "0.1.0",
  "origin": "cross_reference",
@@ -34,7 +34,7 @@
  ],
  "status": "not_evaluated",
  "reason_code": "source_portal_unreachable",
- "reason": "fonte \"ibama_comercializacao\" (dadosabertos.ibama.gov.br › relatorios-de-comercializacao-de-agrotoxicos › Dados - CSV): portal não respondeu: HTTPError: HTTP 502",
+ "reason": "fonte \"ibama_comercializacao\" (dadosabertos.ibama.gov.br › relatorios-de-comercializacao-de-agrotoxicos › Dados - CSV): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=relatorios-de-comercializacao-de-agrotoxicos (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dado",
  "sources": {
   "ibama_comercializacao": {
    "resource": "dadosabertos.ibama.gov.br › relatorios-de-comercializacao-de-agrotoxicos › Dados - CSV",
@@ -48,7 +48,7 @@
   "mapa_agrofit": {
    "resource": "dados.agricultura.gov.br › sistema-de-agrotoxicos-fitossanitarios-agrofit › Produto Técnico",
    "fetch_status": "ok",
-   "sha256": "9474f853b42fc26b7a6cbc5071bbbb1ed2fb5eeba32dfdfcdcffdee109a74c10",
+   "sha256": "da466ef2a64baf351d65e52b6e620ee4bc6b0c8a61f821b580f0bc33e15b1280",
    "url": "https://dados.agricultura.gov.br/dataset/6c913699-e82e-4da3-a0a1-fb6c431e367f/resource/a200c70b-e025-4a9a-be1b-ec7275d7921f/download/agrofitprodutostecnicos.csv",
    "file": "agrofitprodutostecnicos.csv",
    "files": null,

@@ -1,7 +1,7 @@
 {
- "run_id": "48370930507",
+ "run_id": "49833928464",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/48370930507",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/49833928464",
  "id": "biomes-without-infraction",
  "rule_version": "0.1.0",
  "origin": "cross_reference",
@@ -34,7 +34,7 @@
  ],
  "status": "not_evaluated",
  "reason_code": "source_portal_unreachable",
- "reason": "fonte \"ibama_filhos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - biomas): portal não respondeu: HTTPError: HTTP 502",
+ "reason": "fonte \"ibama_filhos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - biomas): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.",
  "sources": {
   "ibama_filhos": {
    "resource": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração - biomas",
