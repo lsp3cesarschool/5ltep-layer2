@@ -1,11 +1,11 @@
 {
- "run_id": "49833928464",
+ "run_id": "51323768693",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/49833928464",
- "started_at": "2026-12-16T15:32:28+00:00",
- "finished_at": "2026-12-16T15:40:40+00:00",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/51323768693",
+ "started_at": "2026-12-23T11:43:35+00:00",
+ "finished_at": "2026-12-23T11:54:08+00:00",
  "engine": {
-  "commit": "097d5e3177c5ee497b1d858e5225a7c17dba341a",
+  "commit": "d9a83d3953d6eed94bb5ea4530151f12998f9e92",
   "uncommitted_changes": false,
   "python": "3.12.16",
   "duckdb": "2.0.1"
@@ -19,10 +19,10 @@
    "mb_per_s": null
   },
   "secondary": {
-   "resources": 4,
-   "bytes": 1092080,
-   "seconds": 2.06,
-   "mb_per_s": 0.53
+   "resources": 0,
+   "bytes": 0,
+   "seconds": 0,
+   "mb_per_s": null
   }
  },
  "rules": [
@@ -248,11 +248,11 @@
   },
   {
    "label": "dados.mma.gov.br › especies-ameacadas › FAUNA - Lista de Espécies Ameaçadas - 2021.csv",
-   "status": "ok",
-   "resource_id": "544f9312-d4c6-4d12-b6ac-51bf3039bbb7",
+   "status": "portal_unreachable",
+   "resource_id": null,
    "metadata_modified": null,
-   "bytes": 172311,
-   "sha256": "d05dda8ece1f7d62aabfa1326c4808d5b1738bf2e7d20e3cdf74b6cab1cd14ad"
+   "bytes": null,
+   "sha256": null
   },
   {
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-termo-de-embargo › Termos de embargo",
@@ -296,11 +296,11 @@
   },
   {
    "label": "dados.florestal.gov.br › especies-florestais-madeireiras-comerciais › Dados_abertos_especies_madeireiras_SNIF_fonte_LPF_SFB",
-   "status": "ok",
-   "resource_id": "cc51c5d9-852b-4890-ba74-9665a720b246",
-   "metadata_modified": "2025-10-24T12:50:44.480424",
-   "bytes": 52331,
-   "sha256": "5ff3e04290644e5b739a354d1e452ca8c78a9ecb9a6b0e7c10df30f07d36f64d"
+   "status": "portal_unreachable",
+   "resource_id": null,
+   "metadata_modified": null,
+   "bytes": null,
+   "sha256": null
   },
   {
    "label": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração",
@@ -384,19 +384,19 @@
   },
   {
    "label": "dados.agricultura.gov.br › sistema-de-agrotoxicos-fitossanitarios-agrofit › Produto Técnico",
-   "status": "ok",
-   "resource_id": "a200c70b-e025-4a9a-be1b-ec7275d7921f",
+   "status": "portal_unreachable",
+   "resource_id": null,
    "metadata_modified": null,
-   "bytes": 728369,
-   "sha256": "da466ef2a64baf351d65e52b6e620ee4bc6b0c8a61f821b580f0bc33e15b1280"
+   "bytes": null,
+   "sha256": null
   },
   {
    "label": "dadosabertos.tse.jus.br › codigos-oficiais-de-uf-e-municipios-segundo-o-tse-e-o-ibge › Códigos oficiais de UF e municípios segundo o TSE e o IBGE",
-   "status": "ok",
-   "resource_id": "c6c767d7-f341-4256-8dff-010683a9c796",
-   "metadata_modified": "2025-06-24T18:07:38.590296",
-   "bytes": 139069,
-   "sha256": "3231aa42d1db9358749668c3dde16ef7a2c377be9d3bbe0f95bbe57ba083c930"
+   "status": "portal_unreachable",
+   "resource_id": null,
+   "metadata_modified": null,
+   "bytes": null,
+   "sha256": null
   }
  ]
 }

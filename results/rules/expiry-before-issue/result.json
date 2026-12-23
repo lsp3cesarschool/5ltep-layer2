@@ -1,7 +1,7 @@
 {
- "run_id": "49833928464",
+ "run_id": "51323768693",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/49833928464",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/51323768693",
  "id": "expiry-before-issue",
  "rule_version": "0.2.0",
  "origin": "expert",
@@ -29,7 +29,7 @@
  ],
  "status": "not_evaluated",
  "reason_code": "source_portal_unreachable",
- "reason": "fonte \"ibama_licencas\" (dadosabertos.ibama.gov.br › licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama › Licenças ambientais de atividades e ...): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port",
+ "reason": "fonte \"ibama_licencas\" (dadosabertos.ibama.gov.br › licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama › Licenças ambientais de atividades e ...): portal não respondeu: HTTPError: 403 Client Error: Forbidden for url: https://dadosabertos.ibama.gov.br/api/3/action/package_show?id=licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama",
  "sources": {
   "ibama_licencas": {
    "resource": "dadosabertos.ibama.gov.br › licencas-ambientais-de-atividades-e-empreendimentos-licenciados-pelo-ibama › Licenças ambientais de atividades e ...",

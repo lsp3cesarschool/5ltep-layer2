@@ -1,7 +1,7 @@
 {
- "run_id": "49833928464",
+ "run_id": "51323768693",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/49833928464",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/51323768693",
  "id": "embargo-link-without-term",
  "rule_version": "0.1.0",
  "origin": "cross_reference",
@@ -33,7 +33,7 @@
  ],
  "status": "not_evaluated",
  "reason_code": "source_portal_unreachable",
- "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=fiscalizacao-auto-de-infracao (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.",
+ "reason": "fonte \"ibama_autos\" (dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração): portal não respondeu: HTTPError: 403 Client Error: Forbidden for url: https://dadosabertos.ibama.gov.br/api/3/action/package_show?id=fiscalizacao-auto-de-infracao",
  "sources": {
   "ibama_autos": {
    "resource": "dadosabertos.ibama.gov.br › fiscalizacao-auto-de-infracao › Autos de infração",

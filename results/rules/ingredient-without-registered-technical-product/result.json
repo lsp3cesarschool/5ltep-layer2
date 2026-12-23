@@ -1,7 +1,7 @@
 {
- "run_id": "49833928464",
+ "run_id": "51323768693",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/49833928464",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/51323768693",
  "id": "ingredient-without-registered-technical-product",
  "rule_version": "0.1.0",
  "origin": "cross_reference",
@@ -34,7 +34,7 @@
  ],
  "status": "not_evaluated",
  "reason_code": "source_portal_unreachable",
- "reason": "fonte \"ibama_comercializacao\" (dadosabertos.ibama.gov.br › relatorios-de-comercializacao-de-agrotoxicos › Dados - CSV): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=relatorios-de-comercializacao-de-agrotoxicos (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dado",
+ "reason": "fonte \"ibama_comercializacao\" (dadosabertos.ibama.gov.br › relatorios-de-comercializacao-de-agrotoxicos › Dados - CSV): portal não respondeu: HTTPError: 403 Client Error: Forbidden for url: https://dadosabertos.ibama.gov.br/api/3/action/package_show?id=relatorios-de-comercializacao-de-agrotoxicos",
  "sources": {
   "ibama_comercializacao": {
    "resource": "dadosabertos.ibama.gov.br › relatorios-de-comercializacao-de-agrotoxicos › Dados - CSV",
@@ -47,10 +47,10 @@
   },
   "mapa_agrofit": {
    "resource": "dados.agricultura.gov.br › sistema-de-agrotoxicos-fitossanitarios-agrofit › Produto Técnico",
-   "fetch_status": "ok",
-   "sha256": "da466ef2a64baf351d65e52b6e620ee4bc6b0c8a61f821b580f0bc33e15b1280",
-   "url": "https://dados.agricultura.gov.br/dataset/6c913699-e82e-4da3-a0a1-fb6c431e367f/resource/a200c70b-e025-4a9a-be1b-ec7275d7921f/download/agrofitprodutostecnicos.csv",
-   "file": "agrofitprodutostecnicos.csv",
+   "fetch_status": "portal_unreachable",
+   "sha256": null,
+   "url": null,
+   "file": null,
    "files": null,
    "archive_members": null
   }

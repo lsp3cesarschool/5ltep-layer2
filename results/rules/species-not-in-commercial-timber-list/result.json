@@ -1,7 +1,7 @@
 {
- "run_id": "49833928464",
+ "run_id": "51323768693",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/49833928464",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/51323768693",
  "id": "species-not-in-commercial-timber-list",
  "rule_version": "0.1.0",
  "origin": "cross_reference",
@@ -34,7 +34,7 @@
  ],
  "status": "not_evaluated",
  "reason_code": "source_portal_unreachable",
- "reason": "fonte \"ibama_if100\" (dadosabertos.ibama.gov.br › volumes-explorados-if-100 › Volumes Explorados - IF 100%): portal não respondeu: sem conexão: HTTPSConnectionPool(host='dadosabertos.ibama.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=volumes-explorados-if-100 (Caused by NameResolutionError(\"HTTPSConnection(host='dadosabertos.ibama.gov.br', port=443): Failed to resolve 'dadosabertos.ibama.gov.",
+ "reason": "fonte \"ibama_if100\" (dadosabertos.ibama.gov.br › volumes-explorados-if-100 › Volumes Explorados - IF 100%): portal não respondeu: HTTPError: 403 Client Error: Forbidden for url: https://dadosabertos.ibama.gov.br/api/3/action/package_show?id=volumes-explorados-if-100",
  "sources": {
   "ibama_if100": {
    "resource": "dadosabertos.ibama.gov.br › volumes-explorados-if-100 › Volumes Explorados - IF 100%",
@@ -47,10 +47,10 @@
   },
   "sfb_madeireiras": {
    "resource": "dados.florestal.gov.br › especies-florestais-madeireiras-comerciais › Dados_abertos_especies_madeireiras_SNIF_fonte_LPF_SFB",
-   "fetch_status": "ok",
-   "sha256": "5ff3e04290644e5b739a354d1e452ca8c78a9ecb9a6b0e7c10df30f07d36f64d",
-   "url": "https://dados.florestal.gov.br/pt_BR/dataset/3b7340db-6f5e-4de4-8543-f75ee204a5e6/resource/cc51c5d9-852b-4890-ba74-9665a720b246/download/dados_abertos_especies_madeireiras_snif_fonte_lpf_sfb.csv",
-   "file": "dados_abertos_especies_madeireiras_snif_fonte_lpf_sfb.csv",
+   "fetch_status": "portal_unreachable",
+   "sha256": null,
+   "url": null,
+   "file": null,
    "files": null,
    "archive_members": null
   }
