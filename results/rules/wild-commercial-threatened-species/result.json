@@ -1,7 +1,7 @@
 {
- "run_id": "51323768693",
+ "run_id": "52746439042",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/51323768693",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/52746439042",
  "id": "wild-commercial-threatened-species",
  "rule_version": "0.1.0",
  "origin": "cross_reference",
@@ -47,10 +47,10 @@
   },
   "mma_fauna_ameacada": {
    "resource": "dados.mma.gov.br › especies-ameacadas › FAUNA - Lista de Espécies Ameaçadas - 2021.csv",
-   "fetch_status": "portal_unreachable",
-   "sha256": null,
-   "url": null,
-   "file": null,
+   "fetch_status": "ok",
+   "sha256": "d05dda8ece1f7d62aabfa1326c4808d5b1738bf2e7d20e3cdf74b6cab1cd14ad",
+   "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/544f9312-d4c6-4d12-b6ac-51bf3039bbb7/download/fauna-ameacada-2021.csv",
+   "file": "fauna-ameacada-2021.csv",
    "files": null,
    "archive_members": null
   }

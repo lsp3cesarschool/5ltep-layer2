@@ -1,7 +1,7 @@
 {
- "run_id": "51323768693",
+ "run_id": "52746439042",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/51323768693",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/52746439042",
  "id": "municipality-state",
  "rule_version": "0.4.0",
  "origin": "cross_reference",
@@ -47,10 +47,10 @@
   },
   "tse_municipios": {
    "resource": "dadosabertos.tse.jus.br › codigos-oficiais-de-uf-e-municipios-segundo-o-tse-e-o-ibge › Códigos oficiais de UF e municípios segundo o TSE e o IBGE",
-   "fetch_status": "portal_unreachable",
-   "sha256": null,
-   "url": null,
-   "file": null,
+   "fetch_status": "ok",
+   "sha256": "a18d13eda75d3f8307b1ffb71aa308586d62ca6d6272f57f4ecd26c19262912c",
+   "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/municipio_tse_ibge/municipio_tse_ibge.zip",
+   "file": "municipio_tse_ibge.zip",
    "files": null,
    "archive_members": "municipio_tse_ibge.csv"
   }

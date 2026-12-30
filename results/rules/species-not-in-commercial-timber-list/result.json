@@ -1,7 +1,7 @@
 {
- "run_id": "51323768693",
+ "run_id": "52746439042",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/51323768693",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/52746439042",
  "id": "species-not-in-commercial-timber-list",
  "rule_version": "0.1.0",
  "origin": "cross_reference",
@@ -47,10 +47,10 @@
   },
   "sfb_madeireiras": {
    "resource": "dados.florestal.gov.br › especies-florestais-madeireiras-comerciais › Dados_abertos_especies_madeireiras_SNIF_fonte_LPF_SFB",
-   "fetch_status": "portal_unreachable",
-   "sha256": null,
-   "url": null,
-   "file": null,
+   "fetch_status": "ok",
+   "sha256": "5ff3e04290644e5b739a354d1e452ca8c78a9ecb9a6b0e7c10df30f07d36f64d",
+   "url": "https://dados.florestal.gov.br/pt_BR/dataset/3b7340db-6f5e-4de4-8543-f75ee204a5e6/resource/cc51c5d9-852b-4890-ba74-9665a720b246/download/dados_abertos_especies_madeireiras_snif_fonte_lpf_sfb.csv",
+   "file": "dados_abertos_especies_madeireiras_snif_fonte_lpf_sfb.csv",
    "files": null,
    "archive_members": null
   }

@@ -1,7 +1,7 @@
 {
- "run_id": "51323768693",
+ "run_id": "52746439042",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/51323768693",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/52746439042",
  "id": "ingredient-without-registered-technical-product",
  "rule_version": "0.1.0",
  "origin": "cross_reference",
@@ -47,10 +47,10 @@
   },
   "mapa_agrofit": {
    "resource": "dados.agricultura.gov.br › sistema-de-agrotoxicos-fitossanitarios-agrofit › Produto Técnico",
-   "fetch_status": "portal_unreachable",
-   "sha256": null,
-   "url": null,
-   "file": null,
+   "fetch_status": "ok",
+   "sha256": "615bea0c094825e1a0e452cc46667394bbc7ebac2bd46d3dc854dad9698e1fa6",
+   "url": "https://dados.agricultura.gov.br/dataset/6c913699-e82e-4da3-a0a1-fb6c431e367f/resource/a200c70b-e025-4a9a-be1b-ec7275d7921f/download/agrofitprodutostecnicos.csv",
+   "file": "agrofitprodutostecnicos.csv",
    "files": null,
    "archive_members": null
   }

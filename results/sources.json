@@ -1,8 +1,8 @@
 {
- "run_id": "51323768693",
+ "run_id": "52746439042",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/51323768693",
- "checked_at": "2026-12-23T11:54:08+00:00",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2/actions/runs/52746439042",
+ "checked_at": "2026-12-30T12:06:33+00:00",
  "sources": [
   {
    "portal": "https://dadosabertos.ibama.gov.br",
@@ -19,7 +19,7 @@
    ],
    "package_show": {
     "http_status": 403,
-    "seconds": 0.17,
+    "seconds": 0.16,
     "error": "HTTPError: 403 Client Error: Forbidden for url: https://dadosabertos.ibama.gov.br/api/3/action/package_show?id=siscites-licencas-de-fauna-e-flora-emitidas"
    },
    "dataset": {},
@@ -34,19 +34,51 @@
    "resource_format": "CSV",
    "label": "dados.mma.gov.br › especies-ameacadas › FAUNA - Lista de Espécies Ameaçadas - 2021.csv",
    "role": "secondary",
-   "status": "portal_unreachable",
-   "reason": "portal não respondeu: sem conexão: HTTPSConnectionPool(host='dados.mma.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=especies-ameacadas (Caused by NewConnectionError(\"HTTPSConnection(host='dados.mma.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreach",
+   "status": "ok",
+   "reason": null,
    "used_by": [
     "wild-commercial-threatened-species"
    ],
    "package_show": {
-    "seconds": 210.43,
-    "error": "sem conexão: HTTPSConnectionPool(host='dados.mma.gov.br', port=443): Max retries exceeded with url: /api/3/action/package_show?id=especies-ameacadas (Caused by NewConnectionError(\"HTTPSConnection(host='dados.mma.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreach"
+    "http_status": 200,
+    "seconds": 0.94
    },
-   "dataset": {},
-   "resource": {},
-   "download": {},
-   "files": []
+   "dataset": {
+    "title": "Espécies Ameaçadas",
+    "organization": "Ministério do Meio Ambiente e Mudança do Clima",
+    "license": "Creative Commons Atribuição",
+    "license_id": "cc-by",
+    "license_url": "http://www.opendefinition.org/licenses/cc-by",
+    "metadata_modified": "2026-11-16T14:55:27.855016"
+   },
+   "resource": {
+    "id": "544f9312-d4c6-4d12-b6ac-51bf3039bbb7",
+    "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/544f9312-d4c6-4d12-b6ac-51bf3039bbb7/download/fauna-ameacada-2021.csv",
+    "name": "FAUNA - Lista de Espécies Ameaçadas - 2021.csv",
+    "metadata_modified": null,
+    "last_modified": "2023-06-16T14:05:52.250257",
+    "size_declared": null
+   },
+   "download": {
+    "http_status": 200,
+    "etag": "\"1686924352.0-172311\"",
+    "last_modified": "Fri, 16 Jun 2023 14:05:52 GMT",
+    "content_type": "text/csv",
+    "served_by": "dados.mma.gov.br",
+    "bytes": 172311,
+    "sha256": "d05dda8ece1f7d62aabfa1326c4808d5b1738bf2e7d20e3cdf74b6cab1cd14ad",
+    "seconds": 0.61,
+    "mb_per_s": 0.282
+   },
+   "files": [
+    {
+     "file": "fauna-ameacada-2021.csv",
+     "url": "https://dados.mma.gov.br/dataset/41a79b71-445f-4a6a-8c70-d46af991292a/resource/544f9312-d4c6-4d12-b6ac-51bf3039bbb7/download/fauna-ameacada-2021.csv",
+     "resource_id": "544f9312-d4c6-4d12-b6ac-51bf3039bbb7",
+     "bytes": 172311,
+     "sha256": "d05dda8ece1f7d62aabfa1326c4808d5b1738bf2e7d20e3cdf74b6cab1cd14ad"
+    }
+   ]
   },
   {
    "portal": "https://dadosabertos.ibama.gov.br",
@@ -154,7 +186,7 @@
    ],
    "package_show": {
     "http_status": 403,
-    "seconds": 0.01,
+    "seconds": 0.0,
     "error": "HTTPError: 403 Client Error: Forbidden for url: https://dadosabertos.ibama.gov.br/api/3/action/package_show?id=sinaflor-pmfs-amazonia-legal"
    },
    "dataset": {},
@@ -169,19 +201,51 @@
    "resource_format": "CSV",
    "label": "dados.florestal.gov.br › especies-florestais-madeireiras-comerciais › Dados_abertos_especies_madeireiras_SNIF_fonte_LPF_SFB",
    "role": "secondary",
-   "status": "portal_unreachable",
-   "reason": "portal não respondeu: tempo esgotado (60 s)",
+   "status": "ok",
+   "reason": null,
    "used_by": [
     "species-not-in-commercial-timber-list"
    ],
    "package_show": {
-    "seconds": 210.52,
-    "error": "tempo esgotado (60 s)"
+    "http_status": 200,
+    "seconds": 0.69
    },
-   "dataset": {},
-   "resource": {},
-   "download": {},
-   "files": []
+   "dataset": {
+    "title": "Espécies florestais madeireiras comerciais",
+    "organization": "Serviço Florestal Brasileiro",
+    "license": "Creative Commons Atribuição",
+    "license_id": "cc-by",
+    "license_url": "http://www.opendefinition.org/licenses/cc-by",
+    "metadata_modified": "2026-07-01T19:22:49.047094"
+   },
+   "resource": {
+    "id": "cc51c5d9-852b-4890-ba74-9665a720b246",
+    "url": "https://dados.florestal.gov.br/pt_BR/dataset/3b7340db-6f5e-4de4-8543-f75ee204a5e6/resource/cc51c5d9-852b-4890-ba74-9665a720b246/download/dados_abertos_especies_madeireiras_snif_fonte_lpf_sfb.csv",
+    "name": "Dados_abertos_especies_madeireiras_SNIF_fonte_LPF_SFB",
+    "metadata_modified": "2025-10-24T12:50:44.480424",
+    "last_modified": "2025-10-24T12:50:44.464057",
+    "size_declared": 52331
+   },
+   "download": {
+    "http_status": 200,
+    "etag": "\"1761310244.5363705-52331-2028540461\"",
+    "last_modified": "Fri, 24 Oct 2025 12:50:44 GMT",
+    "content_type": "text/csv",
+    "served_by": "dados.florestal.gov.br",
+    "bytes": 52331,
+    "sha256": "5ff3e04290644e5b739a354d1e452ca8c78a9ecb9a6b0e7c10df30f07d36f64d",
+    "seconds": 0.5,
+    "mb_per_s": 0.105
+   },
+   "files": [
+    {
+     "file": "dados_abertos_especies_madeireiras_snif_fonte_lpf_sfb.csv",
+     "url": "https://dados.florestal.gov.br/pt_BR/dataset/3b7340db-6f5e-4de4-8543-f75ee204a5e6/resource/cc51c5d9-852b-4890-ba74-9665a720b246/download/dados_abertos_especies_madeireiras_snif_fonte_lpf_sfb.csv",
+     "resource_id": "cc51c5d9-852b-4890-ba74-9665a720b246",
+     "bytes": 52331,
+     "sha256": "5ff3e04290644e5b739a354d1e452ca8c78a9ecb9a6b0e7c10df30f07d36f64d"
+    }
+   ]
   },
   {
    "portal": "https://dadosabertos.ibama.gov.br",
@@ -278,7 +342,7 @@
    ],
    "package_show": {
     "http_status": 403,
-    "seconds": 0.01,
+    "seconds": 0.0,
     "error": "HTTPError: 403 Client Error: Forbidden for url: https://dadosabertos.ibama.gov.br/api/3/action/package_show?id=fiscalizacao-termo-de-apreensao"
    },
    "dataset": {},
@@ -300,7 +364,7 @@
    ],
    "package_show": {
     "http_status": 403,
-    "seconds": 0.01,
+    "seconds": 0.0,
     "error": "HTTPError: 403 Client Error: Forbidden for url: https://dadosabertos.ibama.gov.br/api/3/action/package_show?id=fiscalizacao-auto-de-infracao"
    },
    "dataset": {},
@@ -322,7 +386,7 @@
    ],
    "package_show": {
     "http_status": 403,
-    "seconds": 0.01,
+    "seconds": 0.0,
     "error": "HTTPError: 403 Client Error: Forbidden for url: https://dadosabertos.ibama.gov.br/api/3/action/package_show?id=ato-declaratorio-ambiental-ada"
    },
    "dataset": {},
@@ -415,7 +479,7 @@
    ],
    "package_show": {
     "http_status": 403,
-    "seconds": 0.01,
+    "seconds": 0.0,
     "error": "HTTPError: 403 Client Error: Forbidden for url: https://dadosabertos.ibama.gov.br/api/3/action/package_show?id=relatorios-de-comercializacao-de-agrotoxicos"
    },
    "dataset": {},
@@ -430,19 +494,51 @@
    "resource_format": ".CSV",
    "label": "dados.agricultura.gov.br › sistema-de-agrotoxicos-fitossanitarios-agrofit › Produto Técnico",
    "role": "secondary",
-   "status": "portal_unreachable",
-   "reason": "portal não respondeu: tempo esgotado (60 s)",
+   "status": "ok",
+   "reason": null,
    "used_by": [
     "ingredient-without-registered-technical-product"
    ],
    "package_show": {
-    "seconds": 210.69,
-    "error": "tempo esgotado (60 s)"
+    "http_status": 200,
+    "seconds": 0.73
    },
-   "dataset": {},
-   "resource": {},
-   "download": {},
-   "files": []
+   "dataset": {
+    "title": "Sistema de Agrotóxicos Fitossanitários - Agrofit",
+    "organization": "Ministério da Agricultura e Pecuária",
+    "license": "Creative Commons Atribuição",
+    "license_id": "cc-by",
+    "license_url": "http://www.opendefinition.org/licenses/cc-by",
+    "metadata_modified": "2026-12-30T07:05:10.656317"
+   },
+   "resource": {
+    "id": "a200c70b-e025-4a9a-be1b-ec7275d7921f",
+    "url": "https://dados.agricultura.gov.br/dataset/6c913699-e82e-4da3-a0a1-fb6c431e367f/resource/a200c70b-e025-4a9a-be1b-ec7275d7921f/download/agrofitprodutostecnicos.csv",
+    "name": "Produto Técnico",
+    "metadata_modified": null,
+    "last_modified": "2026-12-29T12:30:13.331362",
+    "size_declared": null
+   },
+   "download": {
+    "http_status": 200,
+    "etag": "\"1798547413.48-710639\"",
+    "last_modified": "Tue, 29 Dec 2026 12:30:13 GMT",
+    "content_type": "text/csv",
+    "served_by": "dados.agricultura.gov.br",
+    "bytes": 710639,
+    "sha256": "615bea0c094825e1a0e452cc46667394bbc7ebac2bd46d3dc854dad9698e1fa6",
+    "seconds": 0.7,
+    "mb_per_s": 1.009
+   },
+   "files": [
+    {
+     "file": "agrofitprodutostecnicos.csv",
+     "url": "https://dados.agricultura.gov.br/dataset/6c913699-e82e-4da3-a0a1-fb6c431e367f/resource/a200c70b-e025-4a9a-be1b-ec7275d7921f/download/agrofitprodutostecnicos.csv",
+     "resource_id": "a200c70b-e025-4a9a-be1b-ec7275d7921f",
+     "bytes": 710639,
+     "sha256": "615bea0c094825e1a0e452cc46667394bbc7ebac2bd46d3dc854dad9698e1fa6"
+    }
+   ]
   },
   {
    "portal": "https://dadosabertos.tse.jus.br",
@@ -451,20 +547,51 @@
    "resource_format": "CSV",
    "label": "dadosabertos.tse.jus.br › codigos-oficiais-de-uf-e-municipios-segundo-o-tse-e-o-ibge › Códigos oficiais de UF e municípios segundo o TSE e o IBGE",
    "role": "secondary",
-   "status": "portal_unreachable",
-   "reason": "portal não respondeu: HTTPError: 403 Client Error: Forbidden for url: https://dadosabertos.tse.jus.br/api/3/action/package_show?id=codigos-oficiais-de-uf-e-municipios-segundo-o-tse-e-o-ibge",
+   "status": "ok",
+   "reason": null,
    "used_by": [
     "municipality-state"
    ],
    "package_show": {
-    "http_status": 403,
-    "seconds": 0.26,
-    "error": "HTTPError: 403 Client Error: Forbidden for url: https://dadosabertos.tse.jus.br/api/3/action/package_show?id=codigos-oficiais-de-uf-e-municipios-segundo-o-tse-e-o-ibge"
+    "http_status": 200,
+    "seconds": 5.77
    },
-   "dataset": {},
-   "resource": {},
-   "download": {},
-   "files": []
+   "dataset": {
+    "title": "Códigos oficiais de UF e municípios segundo o TSE e o IBGE",
+    "organization": "TSE/SMG",
+    "license": "Creative Commons Attribution",
+    "license_id": "cc-by",
+    "license_url": "http://www.opendefinition.org/licenses/cc-by",
+    "metadata_modified": "2025-06-24T18:08:19.929672"
+   },
+   "resource": {
+    "id": "c6c767d7-f341-4256-8dff-010683a9c796",
+    "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/municipio_tse_ibge/municipio_tse_ibge.zip",
+    "name": "Códigos oficiais de UF e municípios segundo o TSE e o IBGE",
+    "metadata_modified": "2025-06-24T18:07:38.590296",
+    "last_modified": null,
+    "size_declared": null
+   },
+   "download": {
+    "http_status": 200,
+    "etag": "\"21f3d-6639c4d0a0252\"",
+    "last_modified": "Sun, 27 Dec 2026 12:00:18 GMT",
+    "content_type": "application/zip",
+    "served_by": "cdn.tse.jus.br",
+    "bytes": 139069,
+    "sha256": "a18d13eda75d3f8307b1ffb71aa308586d62ca6d6272f57f4ecd26c19262912c",
+    "seconds": 0.37,
+    "mb_per_s": 0.379
+   },
+   "files": [
+    {
+     "file": "municipio_tse_ibge.zip",
+     "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/municipio_tse_ibge/municipio_tse_ibge.zip",
+     "resource_id": "c6c767d7-f341-4256-8dff-010683a9c796",
+     "bytes": 139069,
+     "sha256": "a18d13eda75d3f8307b1ffb71aa308586d62ca6d6272f57f4ecd26c19262912c"
+    }
+   ]
   }
  ]
 }
